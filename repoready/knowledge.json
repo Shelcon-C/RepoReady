@@ -1,0 +1,112 @@
+[
+  {
+    "id": "cpython-headers",
+    "title": "CPython C extensions need Python.h",
+    "applicable_problem": "Compilation stops with Python.h missing or a Python C API header error.",
+    "content": "CPython extensions access the interpreter C API through Python.h. A missing-header error points to the compiler's header search path or an unavailable development header set, rather than a missing Python import. Check which interpreter is building the extension and whether its matching headers are present before proposing a system dependency. Header details vary with the CPython version.",
+    "source_url": "https://docs.python.org/3.14/extending/extending.html",
+    "versions": "CPython 3 C extensions; match headers to the target interpreter",
+    "python_versions": ">=3",
+    "platforms": ["any"],
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "native-compiler-toolchain",
+    "title": "Native extensions require system compilers and libraries",
+    "applicable_problem": "A C or C++ extension build cannot find gcc, g++, a compiler, native headers, or a linker library.",
+    "content": "Setuptools extension builds invoke a compiler and linker; source distributions must supply their own auxiliary source and header files. Operating-system dependencies such as compilers and external libraries must also exist in the build system. Inspect the first missing tool, header, or library in the build log. Compiler and linker settings can come from sysconfig, extension metadata, and environment variables including CC, CXX, CFLAGS and LDFLAGS; changing them requires evidence about the target toolchain.",
+    "source_url": "https://setuptools.pypa.io/en/latest/userguide/ext_modules.html",
+    "versions": "Setuptools C/C++ extension builds; compiler and library names depend on the operating system",
+    "python_versions": "",
+    "platforms": ["any"],
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "pip-build-isolation",
+    "title": "PEP 517 build isolation separates build dependencies",
+    "applicable_problem": "A backend import is missing during metadata generation or wheel construction despite being installed at runtime.",
+    "content": "For a PEP 517 source build, pip prepares a temporary build environment, installs declared build requirements, then invokes the backend to obtain metadata and a wheel. Packages installed in the runtime environment do not establish that the isolated build environment has them. Compare the failing import with build-system.requires and any dependencies supplied dynamically by the backend before changing the task's environment plan.",
+    "source_url": "https://pip.pypa.io/en/stable/reference/build-system/",
+    "versions": "pip PEP 517 source builds; backend hooks and declarations determine requirements",
+    "python_versions": "",
+    "platforms": ["any"],
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "pip-no-build-isolation",
+    "title": "Preinstall build requirements before --no-build-isolation",
+    "applicable_problem": "An evidence-backed recovery plan proposes disabling pip's PEP 517 build isolation.",
+    "content": "The pip option --no-build-isolation transfers responsibility for build requirements to the caller. Before the project install, the task environment must already contain its backend and other required build dependencies. Installing only runtime dependencies is insufficient. Preserve the project's declared requirements; use this strategy only when the observed failure justifies it and the controlled plan permits the required installation order.",
+    "source_url": "https://pip.pypa.io/en/stable/reference/build-system/",
+    "versions": "pip PEP 517 builds with the documented --no-build-isolation option",
+    "python_versions": "",
+    "platforms": ["any"],
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "setuptools-build-requirements",
+    "title": "Setuptools plugins and Cython belong to build requirements",
+    "applicable_problem": "A setuptools backend or plugin has a missing build import or an incompatible feature version.",
+    "content": "Setuptools distinguishes build-system requirements from runtime and optional dependencies. Build-time tools and plugins, including Cython and setuptools_scm when used by the project, belong to the build requirements. Requirement specifiers can express supported version ranges and environment markers. Check the project's existing declarations and the failing API before proposing a task-level constraint. The setuptools guidance favors a justified lower bound for a required feature and discourages speculative upper bounds on unreleased versions.",
+    "source_url": "https://setuptools.pypa.io/en/latest/userguide/dependency_management.html",
+    "versions": "Setuptools pyproject.toml builds; feature compatibility must be checked against the installed backend",
+    "python_versions": "",
+    "platforms": ["any"],
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "cython-compilation-stages",
+    "title": "Cython translation and native compilation are separate stages",
+    "applicable_problem": "A pyx extension fails during Cython translation, C compilation, or linking.",
+    "content": "A Cython extension normally passes through two toolchains: Cython translates pyx or Python source into C, then a native compiler builds the importable extension. Distinguish a Cython syntax or API error from a missing compiler or linker library. For packaged builds, a build backend manages platform-specific compilation and wheel generation. Whether Cython is needed for a particular source archive depends on the build configuration and availability of generated C sources; inspect those inputs before installing or constraining it.",
+    "source_url": "https://cython.readthedocs.io/en/stable/src/userguide/source_files_and_compilation.html",
+    "versions": "Cython source extension builds; supported syntax and generated code vary by Cython release",
+    "python_versions": "",
+    "platforms": ["any"],
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "pip-install-options",
+    "title": "Pip install options control distinct behaviors",
+    "applicable_problem": "An install failure involves dependency installation, wheel selection, or backend config settings.",
+    "content": "Pip exposes separate options for different installation decisions: --no-deps skips dependency installation, --only-binary restricts acceptable package formats, and --config-settings forwards backend configuration. These switches are not interchangeable repairs. Consult the installed pip and backend documentation, the project's constraints, and the specific error before selecting an option. In particular, bypassing a Python version requirement does not establish compatibility.",
+    "source_url": "https://pip.pypa.io/en/stable/cli/pip_install/",
+    "versions": "pip install; supported flags and backend settings depend on the installed tool versions",
+    "python_versions": "",
+    "platforms": ["any"],
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "scm-snapshot-version",
+    "title": "SCM version discovery can fail in metadata-free snapshots",
+    "applicable_problem": "setuptools_scm cannot infer a version from a copied source tree or archive without Git metadata.",
+    "content": "A copied source snapshot may lack the SCM information used for dynamic version discovery. Setuptools-scm can also use source-distribution metadata and documented fallback configuration, so first inspect the project's version configuration and retained metadata. Its fallback_version option is used only when other discovery methods fail; without a configured fallback, discovery can raise an error. Establish an evidence-backed version source instead of inventing a release version or automatically changing tracked packaging files.",
+    "source_url": "https://setuptools-scm.readthedocs.io/stable/config/",
+    "versions": "Projects using setuptools-scm dynamic version discovery; fallback behavior depends on configuration",
+    "python_versions": "",
+    "platforms": ["any"],
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "docker-memory-pressure",
+    "title": "Container memory pressure can terminate build processes",
+    "applicable_problem": "A compiler or test process is killed under Docker and container evidence suggests an out-of-memory event.",
+    "content": "Linux memory pressure can cause the kernel to kill container processes. Docker memory limits and host capacity affect this behavior, so compare container termination evidence with configured limits and available resources before treating a killed compiler as a package defect. A bare process exit alone does not prove OOM. Keep resource decisions within the task budget; disabling the OOM safeguards is not a recovery strategy.",
+    "source_url": "https://docs.docker.com/engine/containers/resource_constraints/",
+    "versions": "Docker Engine Linux containers; resource behavior also depends on the host kernel",
+    "python_versions": "",
+    "platforms": ["linux"],
+    "verified_at": "2026-12-03"
+  },
+  {
+    "id": "docker-dns-network",
+    "title": "Container DNS and network access affect package downloads",
+    "applicable_problem": "Package downloads fail with DNS name-resolution errors or connection failures inside Docker.",
+    "content": "A container sees its own network interfaces, routes and DNS configuration. Docker's default bridge copies host resolver settings, while custom networks use Docker's embedded DNS to forward external lookups. Host success therefore does not establish that the container can resolve and reach the package index. Inspect the container's network mode and captured download error before blaming dependency versions. A task that intentionally disables network access cannot recover a download by changing a Python package constraint.",
+    "source_url": "https://docs.docker.com/engine/network/",
+    "versions": "Docker Engine container networking; resolver behavior depends on network mode",
+    "python_versions": "",
+    "platforms": ["any"],
+    "verified_at": "2026-12-03"
+  }
+]

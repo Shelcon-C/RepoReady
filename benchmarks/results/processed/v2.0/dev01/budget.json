@@ -1,0 +1,44 @@
+{
+  "batch": "dev01",
+  "canonical_cells": 2,
+  "e3a1_ref": {
+    "code": "a47fde02714704b60bc9641360e6b3db9e742ed6",
+    "config": {
+      "data_version": "v2.0",
+      "model_calls": 0,
+      "pip_index_url": "https://pypi.tuna.tsinghua.edu.cn/simple",
+      "protocol_version": "v2.0"
+    },
+    "groups": {
+      "baseline": {
+        "fn": 0,
+        "fp": 4,
+        "tn": 3,
+        "tp": 5
+      },
+      "observed": {
+        "fn": 0,
+        "fp": 0,
+        "tn": 7,
+        "tp": 5
+      }
+    },
+    "manifest": "d76c07330e192cd865a0406b197aa1f94fe75afafb8b6c15be446b700e159d07",
+    "mismatches": [],
+    "paired_timing": {
+      "baseline": 0.5665,
+      "n": 10,
+      "verifier": 3.333030796499984
+    }
+  },
+  "freeze_global_cap": 120000,
+  "freeze_pool_caps": {
+    "dev": 120000,
+    "e1": 0,
+    "e2": 0,
+    "retry": 0
+  },
+  "physical_attempts": 2,
+  "protocol_version": "v2.0",
+  "request_ledger_events": 4
+}

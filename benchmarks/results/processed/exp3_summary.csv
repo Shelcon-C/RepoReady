@@ -1,0 +1,4 @@
+group,n,resolved,eval_errors,total_tokens,median_tokens,median_duration_s,median_tool_calls,total_env_setup_calls,median_steps_to_first_test,first_test_censored,median_steps_to_first_green,first_green_censored
+raw,6,6,0,715642,126728.0,49.16,19.5,1,11.5,0,12,3
+env_ready,6,5,0,548168,96696.0,46.32,16.5,0,15.0,2,14,3
+repoready,6,6,0,894099,152867.0,44.11,22.5,0,11,1,11,1

@@ -1,0 +1,36 @@
+{
+  "source": "JetBrains-Research/EnvBench",
+  "revision": "d1e96e6b10335cad40ac7b4f709f46a2c579765a",
+  "license": null,
+  "pool": 550,
+  "hard": 270,
+  "seen": 22,
+  "screened": 76,
+  "counts": {
+    "accepted": 15,
+    "requires_external_service": 5,
+    "SCREEN_UNAVAILABLE": 40,
+    "missing_license_or_tests": 8,
+    "layer_full": 8
+  },
+  "digests": {
+    ".repoready/envbench-metadata/splits__python_single_dm_in_root_folder_full.jsonl": "8df9af39e07e4b09493d7176a95c4b3b555c7635a49aae053b9fea575d2bd6ff",
+    ".repoready/envbench-metadata/splits__python_baseline_failure.jsonl": "f145b829393a1da17aced5cf96d28173c2b4a9ebc7dcb9a849fa7a6f8031b01e",
+    "benchmarks/datasets/v2.0/e1/manifest.jsonl": "0872a0dc51b28658b6b6976098cfda4d4c2fce6487975ac9b56e1d67a214d430",
+    "benchmarks/datasets/v2.0/e1/seen_repos.jsonl": "b0188e7f4d8e85c3f115efa458553fc35f8171ae8299e6e69bf258f84f3ee884",
+    "benchmarks/datasets/v2.0/e1/selection_log.jsonl": "a5d80d57144894a3d80370ffd949233cf8da0af3f8a9f6db3ac27e877ae9764a",
+    "benchmarks/datasets/v2.0/e2/manifest.jsonl": "4467fbb892fcdb140ee74e22282e02287360454a69f172e96390018563609c7d",
+    "repoready/knowledge.json": "c9792944791312f3de44a2a5215d8b3d775270663a216aa2a4ed5d02021029d0",
+    "benchmarks/configs/v2.0.json": "9757285401d8969bd849bc8261277f147516c3749c783a19b4756dea2e7cea8a"
+  },
+  "development": {
+    "source": "benchmarks/results/raw/v1.1/exp1_envbench/EB-DEV-01/agent/r1/a1/recovery/recovery_history.json",
+    "query_digest": "4794816ca10485b7435b7f4622af9c6c2b3258639549a97ae98ae191843fd330",
+    "returned_ids": [
+      "cpython-headers",
+      "docker-memory-pressure",
+      "docker-dns-network"
+    ],
+    "model_calls": 0
+  }
+}

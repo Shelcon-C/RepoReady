@@ -1,0 +1,5 @@
+group,case_kind,n,tp,fp_false_ready,tn,fn_false_block,binary_accuracy,multi_state_match,median_duration_s
+baseline,runtime,11,1,6,4,0,0.4545,5/11,0.555
+baseline,guard,1,0,1,0,0,0.0,0/1,0.0
+verifier,runtime,11,1,0,10,0,1.0,11/11,2.713
+verifier,guard,1,0,0,1,0,1.0,1/1,0.0

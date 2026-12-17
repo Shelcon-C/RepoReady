@@ -1,0 +1,49 @@
+{
+  "protocol_version": "v2.0",
+  "data_version": "v2.0",
+  "main_model": {
+    "model_name": "glm-4.5-air",
+    "api_host": "open.bigmodel.cn",
+    "prompt_version": "diagnostic-v3",
+    "temperature": 0.0,
+    "max_context_tokens": 16384,
+    "max_output_tokens": 2048
+  },
+  "download": {
+    "pip_index_url": "https://pypi.tuna.tsinghua.edu.cn/simple",
+    "pip_cache_dir": ".repoready/repoready-pip-cache",
+    "fix08_no_cache_exception": true,
+    "apt_mirror": "http://mirrors.tuna.tsinghua.edu.cn/debian"
+  },
+  "budget": {
+    "dev": 120000,
+    "e1": 1080000,
+    "e2": 700000,
+    "retry": 100000,
+    "additional_limit": 2000000,
+    "cumulative_limit": 7000000,
+    "reserve": 3000000
+  },
+  "seed": 20261212,
+  "paid_enabled": false,
+  "request_token_bound": null,
+  "recovery": {
+    "max_rebuilds": 2,
+    "round_max_model_calls": 8,
+    "round_max_tool_calls": 24,
+    "round_timeout_s": 180,
+    "total_max_model_calls": 12,
+    "total_max_tool_calls": 36,
+    "recovery_total_timeout_s": 900,
+    "fixture_install_timeout_s": 300,
+    "fixture_project_build_timeout_s": 180,
+    "control_install_timeout_s": 300,
+    "control_project_build_timeout_s": 180,
+    "envbench_install_timeout_s": 600,
+    "envbench_project_build_timeout_s": 300,
+    "smoke_timeout_s": 90,
+    "verify_timeout_s": 120,
+    "max_infra_retries": 1,
+    "concurrency": 1
+  }
+}

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="E2 BM25 Knowledge Injection Ablation">
+  <defs>
+    <style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }</style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="900" height="360" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="28" y="34" font-size="18" font-weight="700" fill="#0F172A">E2 BM25 Knowledge Injection Ablation (Direct Coverage: FIX-01/03/04/08)</text>
+  <text x="28" y="54" font-size="12" fill="#64748B">High retrieval &amp; delivery fidelity (100%), moderate citation (50%), but 0 pp recovery gain and +70.5% token overhead</text>
+  <rect x="28" y="76" width="430" height="256" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="44" y="102" font-size="13" font-weight="700" fill="#0F172A">BM25 Knowledge Pipeline Funnel (Direct N=4)</text>
+  <text x="44" y="137" font-size="11" font-weight="600" fill="#1E293B">BM25 Hit@3 (Expected KB Retrieved)</text>
+  <rect x="235" y="126" width="150" height="16" rx="4" fill="#E2E8F0"/>
+  <rect x="235" y="126" width="150" height="16" rx="4" fill="#3B82F6"/>
+  <text x="394" y="138" font-size="11.5" font-weight="700" fill="#0F172A">4/4 (100%)</text>
+  <text x="44" y="177" font-size="11" font-weight="600" fill="#1E293B">Prompt Delivery (sent_ids Confirmed)</text>
+  <rect x="235" y="166" width="150" height="16" rx="4" fill="#E2E8F0"/>
+  <rect x="235" y="166" width="150" height="16" rx="4" fill="#6366F1"/>
+  <text x="394" y="178" font-size="11.5" font-weight="700" fill="#0F172A">4/4 (100%)</text>
+  <text x="44" y="217" font-size="11" font-weight="600" fill="#1E293B">Model Citation (cited_ids Confirmed)</text>
+  <rect x="235" y="206" width="150" height="16" rx="4" fill="#E2E8F0"/>
+  <rect x="235" y="206" width="75" height="16" rx="4" fill="#F59E0B"/>
+  <text x="394" y="218" font-size="11.5" font-weight="700" fill="#0F172A">2/4 (50%)</text>
+  <text x="44" y="257" font-size="11" font-weight="600" fill="#1E293B">Agent+BM25 Recovery Success</text>
+  <rect x="235" y="246" width="150" height="16" rx="4" fill="#E2E8F0"/>
+  <rect x="235" y="246" width="37" height="16" rx="4" fill="#EF4444"/>
+  <text x="394" y="258" font-size="11.5" font-weight="700" fill="#0F172A">1/4 (25%)</text>
+  <text x="44" y="297" font-size="11" font-weight="600" fill="#1E293B">Agent Baseline Recovery Success</text>
+  <rect x="235" y="286" width="150" height="16" rx="4" fill="#E2E8F0"/>
+  <rect x="235" y="286" width="37" height="16" rx="4" fill="#64748B"/>
+  <text x="394" y="298" font-size="11.5" font-weight="700" fill="#0F172A">1/4 (25%)</text>
+  <rect x="478" y="76" width="394" height="256" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="494" y="102" font-size="13" font-weight="700" fill="#0F172A">Token Overhead: Agent vs Agent+BM25</text>
+  <text x="494" y="128" font-size="11" font-weight="600" fill="#1E293B">Direct-4: Agent</text>
+  <text x="856" y="128" text-anchor="end" font-size="11" font-weight="700" fill="#0F172A">77,771</text>
+  <rect x="494" y="134" width="362" height="14" rx="4" fill="#E2E8F0"/>
+  <rect x="494" y="134" width="77" height="14" rx="4" fill="#6366F1"/>
+  <text x="494" y="176" font-size="11" font-weight="600" fill="#1E293B">Direct-4: Agent+BM25 (+70.5%)</text>
+  <text x="856" y="176" text-anchor="end" font-size="11" font-weight="700" fill="#0F172A">132,573</text>
+  <rect x="494" y="182" width="362" height="14" rx="4" fill="#E2E8F0"/>
+  <rect x="494" y="182" width="131" height="14" rx="4" fill="#EF4444"/>
+  <text x="494" y="224" font-size="11" font-weight="600" fill="#1E293B">All-10: Agent</text>
+  <text x="856" y="224" text-anchor="end" font-size="11" font-weight="700" fill="#0F172A">215,893</text>
+  <rect x="494" y="230" width="362" height="14" rx="4" fill="#E2E8F0"/>
+  <rect x="494" y="230" width="213" height="14" rx="4" fill="#4F46E5"/>
+  <text x="494" y="272" font-size="11" font-weight="600" fill="#1E293B">All-10: Agent+BM25 (+30.9%)</text>
+  <text x="856" y="272" text-anchor="end" font-size="11" font-weight="700" fill="#0F172A">282,708</text>
+  <rect x="494" y="278" width="362" height="14" rx="4" fill="#E2E8F0"/>
+  <rect x="494" y="278" width="280" height="14" rx="4" fill="#DC2626"/>
+</svg>

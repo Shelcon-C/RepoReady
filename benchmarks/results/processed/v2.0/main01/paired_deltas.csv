@@ -1,0 +1,2 @@
+comparison,n_total,n_pair,wins,losses,both_ok,both_fail,unpaired,paired_delta,missing_bound_low,missing_bound_high
+e1_hybrid_minus_rule_strict_delivered,15,14,0,0,0,14,1,0.0,-0.0667,0.0667

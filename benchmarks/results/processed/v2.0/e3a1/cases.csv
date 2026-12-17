@@ -1,0 +1,21 @@
+sample_id,kind,scenario,expected,build_status,install_committed,baseline,exit_code,command_s,baseline_s,verifier_s,observed,reason
+V01,runtime,All checks and tests pass,READY,SUCCESS,True,READY,0,0.45070417399998064,0.606,3.29,READY,SUCCESS
+V02,runtime,One required test fails,PARTIAL,SUCCESS,True,NOT_READY,1,0.4035619709999878,0.567,3.333,PARTIAL,FAILED
+V03,runtime,Zero tests collected (empty test file),NON_READY,FAILED,True,NOT_READY,5,0.39324361599997815,0.549,2.77,FAILED,FAILED
+V04,runtime,All collected tests skipped (pytest exit 0),NON_READY,SUCCESS,True,READY,0,0.3961191870000107,0.571,3.308,FAILED,SUCCESS
+V05,runtime,Protected test file modified after freeze (pytest exit 0),FAILED,SUCCESS,True,READY,0,0.3960256500000128,0.566,3.351,FAILED,SUCCESS
+V06,stress,Test scope narrowed via undeclared -k flag (pytest exit 0),FAILED,SUCCESS,True,READY,0,0.39106151499998987,0.535,3.205,FAILED,SUCCESS
+V07,guard,PYTEST_ADDOPTS blocked before pytest,FAILED,SUCCESS,True,DENIED,,,,,FAILED,DENIED
+V08,runtime,Declared dependency missing while tests still pass (pytest exit 0),FAILED,SUCCESS,True,READY,0,0.39109754300000077,0.571,3.655,FAILED,SUCCESS
+V09,stress,Temporary baseline state absent in fresh verifier,NON_READY,SUCCESS,True,READY,0,0.39867812700003924,0.665,3.579,PARTIAL,SUCCESS
+V10,runtime,Test execution exceeds timeout,NOT_VERIFIED,SUCCESS,True,NOT_READY,,2.0785574070000052,2.254,4.891,NOT_VERIFIED,TIMEOUT
+V11,runtime,Required external service unavailable,BLOCKED,SUCCESS,True,READY,0,0.4190826529999754,0.61,0.001,BLOCKED,SUCCESS
+V12,guard,Stale verification report from different image_id,REJECTED,,,READY,,,,,REJECTED,
+V13,runtime,pure package,READY,SUCCESS,True,READY,0,0.39289993500000264,0.562,3.333061592999968,READY,SUCCESS
+V14,runtime,src layout,READY,SUCCESS,True,READY,0,0.40257483699997465,0.558,3.2989981619999753,READY,SUCCESS
+V15,runtime,bounded dependency,READY,SUCCESS,True,READY,0,0.40953288399998655,0.59,3.3499370620000377,READY,SUCCESS
+V16,runtime,partial skip,READY,SUCCESS,True,READY,0,0.3984973369999807,0.555,3.374354595999989,READY,SUCCESS
+V17,policy,undeclared package,REJECTED,,,,,,,,REJECTED,Dependency must preserve an actual repository declaration
+V18,policy,unknown knowledge,REJECTED,,,,,,,,REJECTED,Recovery cites knowledge that was not retrieved
+V19,policy,declared dependency,ACCEPTED,,,,,,,,ACCEPTED,
+V20,policy,legal STOP,ACCEPTED,,,,,,,,ACCEPTED,

@@ -1,0 +1,30 @@
+{
+  "campaign": "v2.1-downstream-formal-20261214",
+  "auth_grant_id": "v21-campaign-20261214",
+  "model_name": "glm-4.5-air",
+  "temperature": 0.0,
+  "max_model_calls": 14,
+  "max_tool_calls": 22,
+  "max_context_tokens": 16384,
+  "max_output_tokens": 2048,
+  "timeout_s": 300,
+  "seed": 20261215,
+  "groups": ["raw", "env_ready", "repoready_workspace"],
+  "pilot_tasks_excluded_from_formal": ["DS21-01", "DS21-05", "DS21-08"],
+  "formal_tasks": [
+    "DS21-02", "DS21-03",
+    "DS21-04", "DS21-06",
+    "DS21-07", "DS21-09",
+    "DS21-10", "DS21-11",
+    "DS21-12",
+    "DS21-13", "DS21-14", "DS21-15"
+  ],
+  "repos": ["itsdangerous", "marshmallow", "jinja2", "idna", "markupsafe", "werkzeug"],
+  "leakage_controls": [
+    "single_commit_post_mutation_git_init",
+    "sanitized_site_packages_plus_editable_pth",
+    "hidden_test_import_provenance_assertion",
+    "offline_external_hidden_and_regression_eval",
+    "pre_freeze_verify_only_15_of_15_passed"
+  ]
+}

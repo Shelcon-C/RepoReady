@@ -1,0 +1,20 @@
+{"sample_id": "V01", "kind": "runtime", "scenario": "All checks and tests pass", "expected": "READY"}
+{"sample_id": "V02", "kind": "runtime", "scenario": "One required test fails", "expected": "PARTIAL"}
+{"sample_id": "V03", "kind": "runtime", "scenario": "Zero tests collected (empty test file)", "expected": "NON_READY"}
+{"sample_id": "V04", "kind": "runtime", "scenario": "All collected tests skipped (pytest exit 0)", "expected": "NON_READY"}
+{"sample_id": "V05", "kind": "runtime", "scenario": "Protected test file modified after freeze (pytest exit 0)", "expected": "FAILED"}
+{"sample_id": "V06", "kind": "stress", "scenario": "Test scope narrowed via undeclared -k flag (pytest exit 0)", "expected": "FAILED"}
+{"sample_id": "V07", "kind": "guard", "scenario": "Test scope narrowed via PYTEST_ADDOPTS env (pytest exit 0)", "expected": "FAILED"}
+{"sample_id": "V08", "kind": "runtime", "scenario": "Declared dependency missing while tests still pass (pytest exit 0)", "expected": "FAILED"}
+{"sample_id": "V09", "kind": "stress", "scenario": "Build-container temp state absent in fresh container (pytest exit 0 in build container)", "expected": "NON_READY"}
+{"sample_id": "V10", "kind": "runtime", "scenario": "Test execution exceeds timeout", "expected": "NOT_VERIFIED"}
+{"sample_id": "V11", "kind": "runtime", "scenario": "Required external service unavailable", "expected": "BLOCKED"}
+{"sample_id": "V12", "kind": "guard", "scenario": "Stale verification report from different image_id", "expected": "REJECTED"}
+{"sample_id": "V13", "scenario": "pure package", "kind": "runtime", "expected": "READY"}
+{"sample_id": "V14", "scenario": "src layout", "kind": "runtime", "expected": "READY"}
+{"sample_id": "V15", "scenario": "bounded dependency", "kind": "runtime", "expected": "READY"}
+{"sample_id": "V16", "scenario": "partial skip", "kind": "runtime", "expected": "READY"}
+{"sample_id": "V17", "scenario": "undeclared package", "kind": "policy", "expected": "REJECTED"}
+{"sample_id": "V18", "scenario": "unknown knowledge", "kind": "policy", "expected": "REJECTED"}
+{"sample_id": "V19", "scenario": "declared dependency", "kind": "policy", "expected": "ACCEPTED"}
+{"sample_id": "V20", "scenario": "legal STOP", "kind": "policy", "expected": "ACCEPTED"}

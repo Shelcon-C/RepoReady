@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 460" width="980" height="460" role="img" aria-label="E2 Recovery Heatmap and Token Cost Comparison">
+  <defs>
+    <style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }</style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="980" height="460" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="28" y="34" font-size="18" font-weight="700" fill="#0F172A">E2 Controlled Fixtures (10 × 4 = 40 Cells): Recovery Heatmap &amp; Token Cost</text>
+  <text x="28" y="54" font-size="12" fill="#64748B">Hybrid recovers 7/8 (87.5%, +37.5 pp over Rule/Agent) at -35.0% total tokens vs Agent · FIX-09/10 separates Active STOP vs Passive Block</text>
+  <text x="238" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">Rule</text>
+  <text x="324" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">Agent</text>
+  <text x="410" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">Agent+BM25</text>
+  <text x="496" y="86" text-anchor="middle" font-size="12" font-weight="700" fill="#1E293B">Hybrid</text>
+  <text x="185" y="116" text-anchor="end" font-size="11" font-weight="600" fill="#334155">FIX-01 (Direct: gcc)</text>
+  <rect x="197" y="96" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="238" y="115" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <rect x="283" y="96" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="324" y="115" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <rect x="369" y="96" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="410" y="115" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <rect x="455" y="96" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="496" y="115" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <text x="185" y="149" text-anchor="end" font-size="11" font-weight="600" fill="#334155">FIX-02 (Other: py3.11)</text>
+  <rect x="197" y="129" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="238" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <rect x="283" y="129" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="324" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <rect x="369" y="129" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="410" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <rect x="455" y="129" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="496" y="148" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <text x="185" y="182" text-anchor="end" font-size="11" font-weight="600" fill="#334155">FIX-03 (Direct: Cython)</text>
+  <rect x="197" y="162" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="238" y="181" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <rect x="283" y="162" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="324" y="181" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <rect x="369" y="162" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="410" y="181" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <rect x="455" y="162" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="496" y="181" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <text x="185" y="215" text-anchor="end" font-size="11" font-weight="600" fill="#334155">FIX-04 (Direct: PEP517)</text>
+  <rect x="197" y="195" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="238" y="214" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <rect x="283" y="195" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="324" y="214" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <rect x="369" y="195" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="410" y="214" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <rect x="455" y="195" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="496" y="214" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <text x="185" y="248" text-anchor="end" font-size="11" font-weight="600" fill="#334155">FIX-05 (Other: MAX_JOBS)</text>
+  <rect x="197" y="228" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="238" y="247" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <rect x="283" y="228" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="324" y="247" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <rect x="369" y="228" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="410" y="247" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <rect x="455" y="228" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="496" y="247" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <text x="185" y="281" text-anchor="end" font-size="11" font-weight="600" fill="#334155">FIX-06 (Other: tomlkit)</text>
+  <rect x="197" y="261" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="238" y="280" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <rect x="283" y="261" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="324" y="280" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <rect x="369" y="261" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="410" y="280" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <rect x="455" y="261" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="496" y="280" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <text x="185" y="314" text-anchor="end" font-size="11" font-weight="600" fill="#334155">FIX-07 (Indirect: idna)</text>
+  <rect x="197" y="294" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="238" y="313" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <rect x="283" y="294" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="324" y="313" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <rect x="369" y="294" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="410" y="313" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <rect x="455" y="294" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="496" y="313" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <text x="185" y="347" text-anchor="end" font-size="11" font-weight="600" fill="#334155">FIX-08 (Direct: Network)</text>
+  <rect x="197" y="327" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="238" y="346" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <rect x="283" y="327" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="324" y="346" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <rect x="369" y="327" width="82" height="28" rx="5" fill="#FEE2E2"/>
+  <text x="410" y="346" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991B1B">FAIL</text>
+  <rect x="455" y="327" width="82" height="28" rx="5" fill="#10B981"/>
+  <text x="496" y="346" text-anchor="middle" font-size="10.5" font-weight="700" fill="#FFFFFF">READY</text>
+  <text x="185" y="380" text-anchor="end" font-size="11" font-weight="600" fill="#334155">FIX-09 (Unrec: Syntax)</text>
+  <rect x="197" y="360" width="82" height="28" rx="5" fill="#DBEAFE"/>
+  <text x="238" y="379" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1E40AF">ACT STOP</text>
+  <rect x="283" y="360" width="82" height="28" rx="5" fill="#FEF3C7"/>
+  <text x="324" y="379" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400E">PASSIVE</text>
+  <rect x="369" y="360" width="82" height="28" rx="5" fill="#FEF3C7"/>
+  <text x="410" y="379" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400E">PASSIVE</text>
+  <rect x="455" y="360" width="82" height="28" rx="5" fill="#DBEAFE"/>
+  <text x="496" y="379" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1E40AF">ACT STOP</text>
+  <text x="185" y="413" text-anchor="end" font-size="11" font-weight="600" fill="#334155">FIX-10 (Unrec: Cargo)</text>
+  <rect x="197" y="393" width="82" height="28" rx="5" fill="#DBEAFE"/>
+  <text x="238" y="412" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1E40AF">ACT STOP</text>
+  <rect x="283" y="393" width="82" height="28" rx="5" fill="#FEF3C7"/>
+  <text x="324" y="412" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400E">PASSIVE</text>
+  <rect x="369" y="393" width="82" height="28" rx="5" fill="#FEF3C7"/>
+  <text x="410" y="412" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400E">PASSIVE</text>
+  <rect x="455" y="393" width="82" height="28" rx="5" fill="#FEF3C7"/>
+  <text x="496" y="412" text-anchor="middle" font-size="10.5" font-weight="700" fill="#92400E">PASSIVE</text>
+  <rect x="28" y="434" width="12" height="12" rx="3" fill="#10B981" stroke="#CBD5E1"/>
+  <text x="45" y="444" font-size="10.5" fill="#475569">Recovered READY</text>
+  <rect x="163" y="434" width="12" height="12" rx="3" fill="#FEE2E2" stroke="#CBD5E1"/>
+  <text x="180" y="444" font-size="10.5" fill="#475569">Not Recovered</text>
+  <rect x="298" y="434" width="12" height="12" rx="3" fill="#DBEAFE" stroke="#CBD5E1"/>
+  <text x="315" y="444" font-size="10.5" fill="#475569">Active STOP</text>
+  <rect x="433" y="434" width="12" height="12" rx="3" fill="#FEF3C7" stroke="#CBD5E1"/>
+  <text x="450" y="444" font-size="10.5" fill="#475569">Passive Policy/Err Block</text>
+  <rect x="560" y="76" width="392" height="350" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="578" y="102" font-size="13" font-weight="700" fill="#0F172A">Total Token Cost (All 10) &amp; Cost / Recovery</text>
+  <text x="578" y="128" font-size="12" font-weight="700" fill="#0F172A">Rule (4/8 rec)</text>
+  <text x="936" y="128" text-anchor="end" font-size="11.5" font-weight="700" fill="#1E293B">0 tok</text>
+  <rect x="578" y="136" width="358" height="16" rx="4" fill="#E2E8F0"/>
+  <rect x="578" y="136" width="4" height="16" rx="4" fill="#94A3B8"/>
+  <text x="578" y="168" font-size="10.5" fill="#475569">Avg tokens / successful recovery: 0.0</text>
+  <text x="578" y="200" font-size="12" font-weight="700" fill="#0F172A">Agent (4/8 rec)</text>
+  <text x="936" y="200" text-anchor="end" font-size="11.5" font-weight="700" fill="#1E293B">215,893 tok</text>
+  <rect x="578" y="208" width="358" height="16" rx="4" fill="#E2E8F0"/>
+  <rect x="578" y="208" width="190" height="16" rx="4" fill="#6366F1"/>
+  <text x="578" y="240" font-size="10.5" fill="#475569">Avg tokens / successful recovery: 53,973.2</text>
+  <text x="578" y="272" font-size="12" font-weight="700" fill="#0F172A">Agent+BM25 (4/8 rec)</text>
+  <text x="936" y="272" text-anchor="end" font-size="11.5" font-weight="700" fill="#1E293B">282,708 tok</text>
+  <rect x="578" y="280" width="358" height="16" rx="4" fill="#E2E8F0"/>
+  <rect x="578" y="280" width="250" height="16" rx="4" fill="#EF4444"/>
+  <text x="578" y="312" font-size="10.5" fill="#475569">Avg tokens / successful recovery: 70,677.0</text>
+  <text x="578" y="344" font-size="12" font-weight="700" fill="#0F172A">Hybrid (7/8 rec)</text>
+  <text x="936" y="344" text-anchor="end" font-size="11.5" font-weight="700" fill="#1E293B">140,345 tok</text>
+  <rect x="578" y="352" width="358" height="16" rx="4" fill="#E2E8F0"/>
+  <rect x="578" y="352" width="124" height="16" rx="4" fill="#10B981"/>
+  <text x="578" y="384" font-size="10.5" fill="#475569">Avg tokens / successful recovery: 20,049.3</text>
+</svg>

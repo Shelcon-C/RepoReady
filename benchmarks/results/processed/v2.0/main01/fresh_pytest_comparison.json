@@ -1,0 +1,826 @@
+{
+  "venv_python": "/workspace/state/venv/bin/python",
+  "total_unique_candidates": 20,
+  "agreed_count": 20,
+  "agreement_rate": 1.0,
+  "results": [
+    {
+      "experiment": "e1",
+      "sample_id": "E-04",
+      "image_id": "sha256:eefffb4398a05b39c25a6c25ad9cca1ce92dcfc8d3bedc2b480779937fa210ef",
+      "groups": [
+        "static",
+        "hybrid",
+        "rule"
+      ],
+      "repoready_readiness": "PARTIAL",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 374,
+        "parsed": true,
+        "tests": 374,
+        "passed": 346,
+        "failures": 2,
+        "errors": 9,
+        "skipped": 17,
+        "failed_test_ids": [
+          "tests.refiners.test_hash::test_hash_opensubtitles",
+          "tests.refiners.test_hash::test_hash_thesubdb",
+          "tests.test_core::test_refine_video_metadata",
+          "tests.test_core::test_scan_video_broken",
+          "tests.test_core::test_scan_archive_with_one_video",
+          "tests.test_core::test_scan_archive_with_multiple_videos",
+          "tests.test_core::test_scan_archive_with_no_video",
+          "tests.test_core::test_scan_bad_archive",
+          "tests.test_core::test_scan_password_protected_archive",
+          "tests.test_extensions::test_registrable_extension_manager_register",
+          "tests.test_extensions::test_registrable_extension_manager_unregister"
+        ],
+        "failure_types": {
+          "error": 9,
+          "failure": 2
+        },
+        "exit_code": 1,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 1,
+      "fresh_pytest_pass": false,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        "ERROR tests/test_core.py::test_scan_bad_archive - requests.exceptions.Connect...",
+        "ERROR tests/test_core.py::test_scan_password_protected_archive - requests.exc...",
+        "2 failed, 346 passed, 16 skipped, 1 xfailed, 9 errors in 11.93s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-01",
+      "image_id": "sha256:7b94bc0944337d908d015a740253afa62025882814f2ce974e5887d2219a2b14",
+      "groups": [
+        "agent_injected"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.01s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-01",
+      "image_id": "sha256:9521ed236f9d9873b2de753cff58b90f429460ba1fab24c13c19ccbec2a13684",
+      "groups": [
+        "hybrid"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.01s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-01",
+      "image_id": "sha256:ea16532e2449bd456056e3e9f798ec40553207751cd7e38ba72f6513cfacb4ab",
+      "groups": [
+        "agent"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.00s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-02",
+      "image_id": "sha256:363d7f22931db09d7f7709487185e280436d605ac4d59276a5ce235539be6a4c",
+      "groups": [
+        "hybrid"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.00s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-02",
+      "image_id": "sha256:7f59bb6a55546b09d3d0adb0e1a2f360655a3ea37791ab2e402557ef36553d34",
+      "groups": [
+        "agent"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.00s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-02",
+      "image_id": "sha256:b51d50ca17850011e66ca24f8f15b164b3cea183ca8b916463eca061285bf049",
+      "groups": [
+        "agent_injected"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.00s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-03",
+      "image_id": "sha256:14e6b5ec30edcddca3212035793b455960bfc65aa301cf977f15950ad6d59136",
+      "groups": [
+        "rule"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.01s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-03",
+      "image_id": "sha256:d7f056b6e69b90ea34de09a22781045445df973166e3bb8fcb8e56314b45f974",
+      "groups": [
+        "hybrid"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.01s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-04",
+      "image_id": "sha256:24642afedb4743cb85b3c5e1871558cf4197a890406ae66580252692b77b62c6",
+      "groups": [
+        "rule"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.00s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-04",
+      "image_id": "sha256:95c6b5f1c66709960c443e8b2b74f1e1a704e750ca033220caad76779c1c9c34",
+      "groups": [
+        "hybrid"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.01s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-05",
+      "image_id": "sha256:43ce9fa0956c93c5af16eac04bebc7bc5553627fdbc232bc7df28808750b695a",
+      "groups": [
+        "agent_injected"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.00s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-05",
+      "image_id": "sha256:cc18ec9e0bf2d16e2b513b60c5fe96c7dea00beb91ed476ac7b2edc5ff2620d4",
+      "groups": [
+        "hybrid"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.01s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-05",
+      "image_id": "sha256:fc84268a7ccec093e57021db63e1777582847fad9b8ef328df926377d5efa8d1",
+      "groups": [
+        "agent"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.01s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-06",
+      "image_id": "sha256:2baa657f500bd7a245ea848e4551e4784fdc78fc83afa5ba851604dc7729113f",
+      "groups": [
+        "hybrid"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.01s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-06",
+      "image_id": "sha256:92684246fa10b66cc5bd58effaeabf2e9dbae201c74e3185eb75e0d203d635c9",
+      "groups": [
+        "agent_injected"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.01s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-06",
+      "image_id": "sha256:c338a724ff5d4eb565420e0dab81e6be84f8e4f28db2ac84ae00b5433e4d7002",
+      "groups": [
+        "rule"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.01s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-06",
+      "image_id": "sha256:f17aca01baaf8a088640c3ec1084f598bc907467fb0e89372af7050963c6efc8",
+      "groups": [
+        "agent"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.01s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-08",
+      "image_id": "sha256:4eda69e3f4e3e456c552bfdb7df0ef09255c40603637d43d5d3eaa8c9d3e81f4",
+      "groups": [
+        "hybrid"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.00s"
+      ]
+    },
+    {
+      "experiment": "e2",
+      "sample_id": "FIX-08",
+      "image_id": "sha256:b921fe1afc1e7cd3a6340760d1ee245db92d5e237c9f91646d552337aa32f16c",
+      "groups": [
+        "rule"
+      ],
+      "repoready_readiness": "READY",
+      "repoready_strict_delivered": false,
+      "test_summary": {
+        "collected": 1,
+        "parsed": true,
+        "tests": 1,
+        "passed": 1,
+        "failures": 0,
+        "errors": 0,
+        "skipped": 0,
+        "failed_test_ids": [],
+        "failure_types": {},
+        "exit_code": 0,
+        "command": [
+          "/workspace/state/venv/bin/python",
+          "-I",
+          "-m",
+          "pytest",
+          "-p",
+          "no:cacheprovider",
+          "--junitxml=/tmp/repoready_pytest.xml",
+          "--",
+          "tests"
+        ]
+      },
+      "fresh_pytest_rc": 0,
+      "fresh_pytest_pass": true,
+      "agrees_with_repoready_ready": true,
+      "output_tail": [
+        ".                                                                        [100%]",
+        "1 passed in 0.00s"
+      ]
+    }
+  ]
+}

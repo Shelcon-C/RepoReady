@@ -1,0 +1,70 @@
+sample,group,attempt,termination,actions,category,history,verification,source
+CTRL-01,agent,2,MODEL_BUDGET,[],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_control/CTRL-01/agent/r1/a2
+CTRL-01,agent_rag,3,MODEL_BUDGET,[],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_control/CTRL-01/agent_rag/r1/a3
+CTRL-01,rule_based,3,UNRECOVERABLE,['STOP'],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_control/CTRL-01/rule_based/r1/a3
+CTRL-02,agent,2,POLICY_DENIED,['ADD_DECLARED_DEPENDENCY'],['PYTHON_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_control/CTRL-02/agent/r1/a2
+CTRL-02,agent_rag,2,POLICY_DENIED,['ADD_DECLARED_DEPENDENCY'],['PYTHON_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_control/CTRL-02/agent_rag/r1/a2
+CTRL-02,rule_based,2,UNRECOVERABLE,['STOP'],['PYTHON_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_control/CTRL-02/rule_based/r1/a2
+CTRL-03,agent,1,MODEL_BUDGET,['SET_BUILD_ENV'],"['BUILD_ENVIRONMENT', 'UNKNOWN']",True,False,benchmarks/results/raw/v1.1/exp1_control/CTRL-03/agent/r1/a1
+CTRL-03,agent_rag,1,MODEL_BUDGET,['SET_BUILD_ENV'],"['BUILD_ENVIRONMENT', 'UNKNOWN']",True,False,benchmarks/results/raw/v1.1/exp1_control/CTRL-03/agent_rag/r1/a1
+CTRL-03,rule_based,2,UNRECOVERABLE,['STOP'],['BUILD_ENVIRONMENT'],True,False,benchmarks/results/raw/v1.1/exp1_control/CTRL-03/rule_based/r1/a2
+EB-TEST-01,agent,1,MODEL_BUDGET,[],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-01/agent/r1/a1
+EB-TEST-01,agent_rag,1,POLICY_DENIED,['ADD_DECLARED_DEPENDENCY'],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-01/agent_rag/r1/a1
+EB-TEST-01,rule_based,1,UNRECOVERABLE,['STOP'],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-01/rule_based/r1/a1
+EB-TEST-02,agent,2,TRANSIENT_GIT_FETCH,[],[],False,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-02/agent/r1/a2
+EB-TEST-02,agent_rag,2,TRANSIENT_GIT_FETCH,[],[],False,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-02/agent_rag/r1/a2
+EB-TEST-02,rule_based,2,UNRECOVERABLE,['STOP'],['BUILD_ENVIRONMENT'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-02/rule_based/r1/a2
+EB-TEST-03,agent,2,BUILD_SUCCESS,[],[],False,True,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-03/agent/r1/a2
+EB-TEST-03,agent_rag,2,BUILD_SUCCESS,[],[],False,True,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-03/agent_rag/r1/a2
+EB-TEST-03,rule_based,2,BUILD_SUCCESS,[],[],False,True,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-03/rule_based/r1/a2
+EB-TEST-04,agent,2,POLICY_DENIED,['SET_BUILD_ENV'],['BUILD_ENVIRONMENT'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-04/agent/r1/a2
+EB-TEST-04,agent_rag,1,POLICY_DENIED,['SET_BUILD_ENV'],['BUILD_ENVIRONMENT'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-04/agent_rag/r1/a1
+EB-TEST-04,rule_based,2,UNRECOVERABLE,['STOP'],['BUILD_ENVIRONMENT'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-04/rule_based/r1/a2
+EB-TEST-05,agent,1,DIAGNOSTIC_FAILED,[],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-05/agent/r1/a1
+EB-TEST-05,agent_rag,1,MODEL_BUDGET,[],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-05/agent_rag/r1/a1
+EB-TEST-05,rule_based,1,UNRECOVERABLE,['STOP'],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-05/rule_based/r1/a1
+EB-TEST-06,agent,1,BUILD_SUCCESS,[],[],False,True,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-06/agent/r1/a1
+EB-TEST-06,agent_rag,1,BUILD_SUCCESS,[],[],False,True,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-06/agent_rag/r1/a1
+EB-TEST-06,rule_based,1,BUILD_SUCCESS,[],[],False,True,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-06/rule_based/r1/a1
+EB-TEST-07,agent,1,UNKNOWN_OUTCOME,[],[],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-07/agent/r1/a1
+EB-TEST-07,agent_rag,1,UNKNOWN_OUTCOME,[],[],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-07/agent_rag/r1/a1
+EB-TEST-07,rule_based,1,UNKNOWN_OUTCOME,[],[],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-07/rule_based/r1/a1
+EB-TEST-08,agent,1,REBUILD_BUDGET,"['ADD_DECLARED_DEPENDENCY', 'ADD_DECLARED_DEPENDENCY', 'ADD_DECLARED_DEPENDENCY']","['PYTHON_DEPENDENCY', 'PYTHON_DEPENDENCY']",True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-08/agent/r1/a1
+EB-TEST-08,agent_rag,1,REBUILD_BUDGET,"['ADD_DECLARED_DEPENDENCY', 'ADD_DECLARED_DEPENDENCY']","['PYTHON_DEPENDENCY', 'PYTHON_DEPENDENCY']",True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-08/agent_rag/r1/a1
+EB-TEST-08,rule_based,1,REBUILD_BUDGET,"['ADD_DECLARED_DEPENDENCY', 'ADD_DECLARED_DEPENDENCY', 'ADD_DECLARED_DEPENDENCY']","['PYTHON_DEPENDENCY', 'PYTHON_DEPENDENCY']",True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-08/rule_based/r1/a1
+EB-TEST-09,agent,1,MODEL_BUDGET,[],['PYTHON_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-09/agent/r1/a1
+EB-TEST-09,agent_rag,1,MODEL_BUDGET,[],['PYTHON_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-09/agent_rag/r1/a1
+EB-TEST-09,rule_based,1,UNRECOVERABLE,['STOP'],['PYTHON_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-09/rule_based/r1/a1
+EB-TEST-10,agent,2,TRANSIENT_GIT_FETCH,[],[],False,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-10/agent/r1/a2
+EB-TEST-10,agent_rag,2,TRANSIENT_GIT_FETCH,[],[],False,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-10/agent_rag/r1/a2
+EB-TEST-10,rule_based,2,TRANSIENT_GIT_FETCH,[],[],False,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-10/rule_based/r1/a2
+FIX-01,agent,1,BUILD_SUCCESS,"['ADD_SYSTEM_PACKAGE', 'ADD_SYSTEM_PACKAGE']","['UNKNOWN', 'SYSTEM_DEPENDENCY']",True,True,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-01/agent/r1/a1
+FIX-01,agent_rag,1,BUILD_SUCCESS,"['ADD_SYSTEM_PACKAGE', 'ADD_SYSTEM_PACKAGE']","['UNKNOWN', 'SYSTEM_DEPENDENCY']",True,True,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-01/agent_rag/r1/a1
+FIX-01,rule_based,1,UNRECOVERABLE,['STOP'],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-01/rule_based/r1/a1
+FIX-02,agent,1,BUILD_SUCCESS,['CHANGE_PYTHON_VERSION'],['UNKNOWN'],True,True,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-02/agent/r1/a1
+FIX-02,agent_rag,1,BUILD_SUCCESS,['CHANGE_PYTHON_VERSION'],['UNKNOWN'],True,True,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-02/agent_rag/r1/a1
+FIX-02,rule_based,1,UNRECOVERABLE,['STOP'],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-02/rule_based/r1/a1
+FIX-03,agent,1,REPEATED_FAILURE,['ADD_BUILD_DEPENDENCY'],['BUILD_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-03/agent/r1/a1
+FIX-03,agent_rag,1,REPEATED_FAILURE,['ADD_BUILD_DEPENDENCY'],['BUILD_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-03/agent_rag/r1/a1
+FIX-03,rule_based,1,BUILD_SUCCESS,"['ADD_BUILD_DEPENDENCY', 'CHANGE_BUILD_ISOLATION']",['BUILD_DEPENDENCY'],True,True,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-03/rule_based/r1/a1
+FIX-04,agent,1,DIAGNOSTIC_FAILED,[],['BUILD_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-04/agent/r1/a1
+FIX-04,agent_rag,1,DIAGNOSTIC_FAILED,[],['BUILD_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-04/agent_rag/r1/a1
+FIX-04,rule_based,1,BUILD_SUCCESS,"['ADD_BUILD_DEPENDENCY', 'CHANGE_BUILD_ISOLATION']",['BUILD_DEPENDENCY'],True,True,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-04/rule_based/r1/a1
+FIX-05,agent,1,BUILD_SUCCESS,['SET_BUILD_ENV'],['UNKNOWN'],True,True,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-05/agent/r1/a1
+FIX-05,agent_rag,1,BUILD_SUCCESS,['SET_BUILD_ENV'],['UNKNOWN'],True,True,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-05/agent_rag/r1/a1
+FIX-05,rule_based,1,UNRECOVERABLE,['STOP'],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-05/rule_based/r1/a1
+FIX-06,agent,1,BUILD_SUCCESS,['ADD_DECLARED_DEPENDENCY'],['PYTHON_DEPENDENCY'],True,True,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-06/agent/r1/a1
+FIX-06,agent_rag,1,BUILD_SUCCESS,['ADD_DECLARED_DEPENDENCY'],['PYTHON_DEPENDENCY'],True,True,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-06/agent_rag/r1/a1
+FIX-06,rule_based,1,BUILD_SUCCESS,['ADD_DECLARED_DEPENDENCY'],['PYTHON_DEPENDENCY'],True,True,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-06/rule_based/r1/a1
+FIX-07,agent,1,DIAGNOSTIC_FAILED,[],['BUILD_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-07/agent/r1/a1
+FIX-07,agent_rag,1,UNSUPPORTED_ACTION,['ADD_BUILD_DEPENDENCY'],['BUILD_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-07/agent_rag/r1/a1
+FIX-07,rule_based,1,REPEATED_FAILURE,"['ADD_DECLARED_DEPENDENCY', 'CHANGE_BUILD_ISOLATION']",['BUILD_DEPENDENCY'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-07/rule_based/r1/a1
+FIX-08,agent,1,DIAGNOSTIC_FAILED,[],['NETWORK'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-08/agent/r1/a1
+FIX-08,agent_rag,1,DIAGNOSTIC_FAILED,[],['NETWORK'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-08/agent_rag/r1/a1
+FIX-08,rule_based,1,BUILD_SUCCESS,['RETRY'],['NETWORK'],True,True,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-08/rule_based/r1/a1
+FIX-09,agent,1,UNRECOVERABLE,['STOP'],['SOURCE_CODE'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-09/agent/r1/a1
+FIX-09,agent_rag,1,DIAGNOSTIC_FAILED,[],['SOURCE_CODE'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-09/agent_rag/r1/a1
+FIX-09,rule_based,1,UNRECOVERABLE,['STOP'],['SOURCE_CODE'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-09/rule_based/r1/a1
+FIX-10,agent,1,POLICY_DENIED,['ADD_SYSTEM_PACKAGE'],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-10/agent/r1/a1
+FIX-10,agent_rag,1,POLICY_DENIED,['ADD_SYSTEM_PACKAGE'],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-10/agent_rag/r1/a1
+FIX-10,rule_based,1,UNRECOVERABLE,['STOP'],['UNKNOWN'],True,False,benchmarks/results/raw/v1.1/exp1_fixtures/FIX-10/rule_based/r1/a1

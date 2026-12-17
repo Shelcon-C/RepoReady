@@ -1,0 +1,13 @@
+stratum,group,n,strict_delivered,ready,partial,runnable,infra_error,not_run
+Easy,static,5,0,0,0,0,0,5
+Easy,rule,5,0,0,0,0,0,5
+Easy,hybrid,5,0,0,0,0,0,5
+Medium,static,5,0,0,0,0,0,5
+Medium,rule,5,0,0,0,0,0,5
+Medium,hybrid,5,0,0,0,0,0,5
+Hard,static,5,0,0,0,0,0,5
+Hard,rule,5,0,0,0,0,0,5
+Hard,hybrid,5,0,0,0,0,0,5
+ALL,static,15,0,0,0,0,0,15
+ALL,rule,15,0,0,0,0,0,15
+ALL,hybrid,15,0,0,0,0,0,15

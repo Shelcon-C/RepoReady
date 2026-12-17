@@ -1,0 +1,22 @@
+sample,round,retrievals,tools,source
+CTRL-01,1,0,"{""read_file"": 7}",benchmarks/results/raw/v1.1/exp1_control/CTRL-01/agent_rag/r1/a3/recovery/recovery_history.json
+CTRL-02,1,0,"{""read_file"": 4}",benchmarks/results/raw/v1.1/exp1_control/CTRL-02/agent_rag/r1/a2/recovery/recovery_history.json
+CTRL-03,1,0,"{""read_file"": 1, ""get_environment_plan"": 1, ""get_build_log"": 1, ""get_execution_result"": 1}",benchmarks/results/raw/v1.1/exp1_control/CTRL-03/agent_rag/r1/a1/recovery/recovery_history.json
+CTRL-03,2,0,"{""get_environment_plan"": 1, ""read_file"": 4}",benchmarks/results/raw/v1.1/exp1_control/CTRL-03/agent_rag/r1/a1/recovery/recovery_history.json
+EB-TEST-01,1,0,"{""read_file"": 1, ""get_build_log"": 1, ""get_execution_result"": 1, ""get_environment_plan"": 1}",benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-01/agent_rag/r1/a1/recovery/recovery_history.json
+EB-TEST-04,1,0,"{""read_file"": 1, ""get_environment_plan"": 1, ""get_build_log"": 1, ""get_execution_result"": 1}",benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-04/agent_rag/r1/a1/recovery/recovery_history.json
+EB-TEST-05,1,0,"{""read_file"": 6, ""get_build_log"": 1}",benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-05/agent_rag/r1/a1/recovery/recovery_history.json
+EB-TEST-08,1,0,"{""read_file"": 2}",benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-08/agent_rag/r1/a1/recovery/recovery_history.json
+EB-TEST-08,2,0,"{""read_file"": 1, ""get_execution_result"": 1, ""get_build_log"": 1}",benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-08/agent_rag/r1/a1/recovery/recovery_history.json
+EB-TEST-09,1,0,"{""get_build_log"": 1, ""read_file"": 4, ""get_execution_result"": 1, ""get_environment_plan"": 1}",benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-09/agent_rag/r1/a1/recovery/recovery_history.json
+FIX-01,1,0,"{""get_environment_plan"": 1, ""read_file"": 3}",benchmarks/results/raw/v1.1/exp1_fixtures/FIX-01/agent_rag/r1/a1/recovery/recovery_history.json
+FIX-01,2,0,"{""get_build_log"": 1, ""read_file"": 3}",benchmarks/results/raw/v1.1/exp1_fixtures/FIX-01/agent_rag/r1/a1/recovery/recovery_history.json
+FIX-02,1,0,"{""read_file"": 2}",benchmarks/results/raw/v1.1/exp1_fixtures/FIX-02/agent_rag/r1/a1/recovery/recovery_history.json
+FIX-03,1,0,"{""read_file"": 2, ""get_environment_plan"": 1, ""get_build_log"": 1, ""get_execution_result"": 1}",benchmarks/results/raw/v1.1/exp1_fixtures/FIX-03/agent_rag/r1/a1/recovery/recovery_history.json
+FIX-04,1,0,"{""read_file"": 3, ""get_build_log"": 1}",benchmarks/results/raw/v1.1/exp1_fixtures/FIX-04/agent_rag/r1/a1/recovery/recovery_history.json
+FIX-05,1,0,"{""read_file"": 4}",benchmarks/results/raw/v1.1/exp1_fixtures/FIX-05/agent_rag/r1/a1/recovery/recovery_history.json
+FIX-06,1,0,"{""read_file"": 2, ""get_execution_result"": 1}",benchmarks/results/raw/v1.1/exp1_fixtures/FIX-06/agent_rag/r1/a1/recovery/recovery_history.json
+FIX-07,1,0,"{""read_file"": 2, ""get_build_log"": 1, ""get_execution_result"": 1}",benchmarks/results/raw/v1.1/exp1_fixtures/FIX-07/agent_rag/r1/a1/recovery/recovery_history.json
+FIX-08,1,0,"{""read_file"": 3, ""get_build_log"": 1}",benchmarks/results/raw/v1.1/exp1_fixtures/FIX-08/agent_rag/r1/a1/recovery/recovery_history.json
+FIX-09,1,0,"{""get_environment_plan"": 1, ""read_file"": 4, ""get_execution_result"": 1}",benchmarks/results/raw/v1.1/exp1_fixtures/FIX-09/agent_rag/r1/a1/recovery/recovery_history.json
+FIX-10,1,0,"{""read_file"": 2, ""get_environment_plan"": 1, ""get_build_log"": 1, ""get_execution_result"": 1}",benchmarks/results/raw/v1.1/exp1_fixtures/FIX-10/agent_rag/r1/a1/recovery/recovery_history.json

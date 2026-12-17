@@ -1,0 +1,5 @@
+sample,code,round,retrievals,source
+EB-DEV-01,uncommitted-dirty,1,0,benchmarks/results/raw/v1.1/exp1_envbench/EB-DEV-01/agent_rag/r1/a1/recovery/recovery_history.json
+EB-DEV-01,uncommitted-dirty,2,0,benchmarks/results/raw/v1.1/exp1_envbench/EB-DEV-01/agent_rag/r1/a1/recovery/recovery_history.json
+EB-DEV-02,uncommitted-dirty,1,0,benchmarks/results/raw/v1.1/exp1_envbench/EB-DEV-02/agent_rag/r1/a1/recovery/recovery_history.json
+CTRL-02,a1bff97613b572ee69ae1eca23f6498b0db1531e,1,2,benchmarks/results/raw/v1.1/exp1_control/CTRL-02/agent_rag/r1/a1/recovery/recovery_history.json

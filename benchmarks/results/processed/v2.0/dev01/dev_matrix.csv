@@ -1,0 +1,3 @@
+experiment,sample_id,repository,group,status,initial_build_status,recovery_status,rebuilds,termination_reason,readiness,delivery_status,workspace_validated,strict_delivered,runnable,shared_result_ref,initial_artifact_id
+dev_pilot,EB-DEV-02,,agent,COMPLETED,FAILED,NOT_RECOVERED,0,POLICY_DENIED,NOT_VERIFIED,NOT_DELIVERED,False,False,False,,e4f201075e6627b1
+dev_pilot,EB-DEV-02,,agent_injected,COMPLETED,FAILED,NOT_RECOVERED,0,MODEL_BUDGET,NOT_VERIFIED,NOT_DELIVERED,False,False,False,,e4f201075e6627b1

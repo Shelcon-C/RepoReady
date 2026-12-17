@@ -1,0 +1,18 @@
+metric,old,new,source,reason,review
+raw steps_to_first_test_run,6/6 median index 11.5,4/6 median index 11.5,leakage_audit.csv,test body evidence,recomputed
+raw steps_to_first_green,3/6 median index 12,4/6 median index 14.0,leakage_audit.csv,test body evidence,recomputed
+env_ready steps_to_first_test_run,4/6 median index 15.0,3/6 median index 14,leakage_audit.csv,test body evidence,recomputed
+env_ready steps_to_first_green,3/6 median index 14,3/6 median index 14,leakage_audit.csv,test body evidence,recomputed
+repoready steps_to_first_test_run,5/6 median index 11,5/6 median index 11,leakage_audit.csv,test body evidence,recomputed
+repoready steps_to_first_green,5/6 median index 11,5/6 median index 11,leakage_audit.csv,test body evidence,recomputed
+agent voluntary stop,2,1,exp1_matrix.csv,UNRECOVERABLE only,recomputed
+agent_rag voluntary stop,1,0,exp1_matrix.csv,UNRECOVERABLE only,recomputed
+rule_based voluntary stop,2,2,exp1_matrix.csv,UNRECOVERABLE only,recomputed
+RAG,no gain,0 searches in 21 rounds,rag.csv,raw evidence and cohort filter,recomputed
+natural candidates,14,2,exp1_matrix.csv,raw evidence and cohort filter,recomputed
+strict false ready,0,N/A,summary.md,raw evidence and cohort filter,UNVERIFIABLE
+FIX-02,Cython,Python 3.12 to 3.11,benchmarks/datasets/fixtures/manifest.jsonl,manifest,recomputed
+FIX-03,libffi,Cython,benchmarks/datasets/fixtures/manifest.jsonl,manifest,recomputed
+FIX-04,SCM,PEP 517,benchmarks/datasets/fixtures/manifest.jsonl,manifest,recomputed
+FIX-05,Python version,MAX_JOBS=2,benchmarks/datasets/fixtures/manifest.jsonl,manifest,recomputed
+FIX-10,external database,Rust/Cargo,benchmarks/datasets/fixtures/manifest.jsonl,manifest,recomputed

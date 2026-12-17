@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "repoready"
+version = "0.1.0"
+description = "Source-grounded Python repository analysis and controlled Docker environment builds"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_LICENSES/CoreCoder.txt"]
+dependencies = ["pydantic>=2.7,<3", "click>=8.1,<9", "openai>=1.0", "rich>=13", "prompt-toolkit>=3", "python-dotenv>=1", "packaging>=24", "docker>=7.1,<8", "rank-bm25>=0.2.2,<1"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.9", "build>=1"]
+
+[project.scripts]
+repoready = "repoready.cli:main"
+
+[tool.setuptools]
+packages = ["repoready", "corecoder", "corecoder.tools"]
+package-dir = {corecoder = "CoreCoder/corecoder"}
+
+[tool.setuptools.package-data]
+repoready = ["knowledge.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 110
+extend-exclude = ["CoreCoder", "benchmarks/results"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]

@@ -1,0 +1,6 @@
+experiment,sample_id,repository,group,status,error_class,raw_termination_reason,manually_verified,evidence_path
+exp1_envbench,EB-TEST-02,mpmath/mpmath,agent,INFRA_ERROR,TRANSIENT_GIT_FETCH,TRANSIENT_GIT_FETCH,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-02/agent/r1/a2
+exp1_envbench,EB-TEST-02,mpmath/mpmath,agent_rag,INFRA_ERROR,TRANSIENT_GIT_FETCH,TRANSIENT_GIT_FETCH,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-02/agent_rag/r1/a2
+exp1_envbench,EB-TEST-10,flask-middleware/flask-security,agent,INFRA_ERROR,UPSTREAM_REF_UNAVAILABLE,TRANSIENT_GIT_FETCH,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-10/agent/r1/a2
+exp1_envbench,EB-TEST-10,flask-middleware/flask-security,agent_rag,INFRA_ERROR,UPSTREAM_REF_UNAVAILABLE,TRANSIENT_GIT_FETCH,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-10/agent_rag/r1/a2
+exp1_envbench,EB-TEST-10,flask-middleware/flask-security,rule_based,INFRA_ERROR,UPSTREAM_REF_UNAVAILABLE,TRANSIENT_GIT_FETCH,False,benchmarks/results/raw/v1.1/exp1_envbench/EB-TEST-10/rule_based/r1/a2

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="360" viewBox="0 0 820 360">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="410" y="28" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="bold" fill="#1f2937">Experiment 3 (Controlled Downstream, 6x3=18) — Tokens &amp; Verification Steps</text>
+<text x="410" y="46" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#6b7280">Small-sample exploratory controlled downstream (markupsafe, idna, colorama) — not SWE-bench</text>
+<text x="215" y="66" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#374151">Median Tokens (k)</text>
+<line x1="70" y1="275" x2="360" y2="275" stroke="#374151"/>
+<rect x="100" y="142.4" width="56" height="132.6" fill="#4e79a7" rx="3"/>
+<text x="128.0" y="137.4" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#111827">126.7k</text>
+<text x="128.0" y="293" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1f2937">raw</text>
+<text x="128.0" y="309" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6b7280">Res 6/6</text>
+<rect x="188" y="173.8" width="56" height="101.2" fill="#f28e2b" rx="3"/>
+<text x="216.0" y="168.8" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#111827">96.7k</text>
+<text x="216.0" y="293" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1f2937">env_ready</text>
+<text x="216.0" y="309" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6b7280">Res 5/6</text>
+<rect x="276" y="115.0" width="56" height="160.0" fill="#59a14f" rx="3"/>
+<text x="304.0" y="110.0" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#111827">152.9k</text>
+<text x="304.0" y="293" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1f2937">repoready</text>
+<text x="304.0" y="309" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6b7280">Res 6/6</text>
+<text x="595" y="66" text-anchor="middle" font-family="sans-serif" font-size="12" font-weight="bold" fill="#374151">Median Tool Calls &amp; First Green</text>
+<line x1="450" y1="275" x2="740" y2="275" stroke="#374151"/>
+<rect x="474" y="135.7" width="26" height="139.3" fill="#4e79a7" fill-opacity="1.0" rx="2"/>
+<text x="487.0" y="130.7" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#111827">19.5</text>
+<rect x="506" y="189.3" width="26" height="85.7" fill="#4e79a7" fill-opacity="0.55" rx="2"/>
+<text x="519.0" y="184.3" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#111827">12</text>
+<text x="503" y="293" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1f2937">raw</text>
+<text x="503" y="309" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6b7280">Green 3/6</text>
+<rect x="566" y="157.1" width="26" height="117.9" fill="#f28e2b" fill-opacity="1.0" rx="2"/>
+<text x="579.0" y="152.1" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#111827">16.5</text>
+<rect x="598" y="175.0" width="26" height="100.0" fill="#f28e2b" fill-opacity="0.55" rx="2"/>
+<text x="611.0" y="170.0" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#111827">14</text>
+<text x="595" y="293" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1f2937">env_ready</text>
+<text x="595" y="309" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6b7280">Green 3/6</text>
+<rect x="658" y="114.3" width="26" height="160.7" fill="#59a14f" fill-opacity="1.0" rx="2"/>
+<text x="671.0" y="109.3" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#111827">22.5</text>
+<rect x="690" y="196.4" width="26" height="78.6" fill="#59a14f" fill-opacity="0.55" rx="2"/>
+<text x="703.0" y="191.4" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#111827">11</text>
+<text x="687" y="293" text-anchor="middle" font-family="sans-serif" font-size="11" fill="#1f2937">repoready</text>
+<text x="687" y="309" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6b7280">Green 5/6</text>
+<text x="595" y="340" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#6b7280">Dark bar = median tool calls | Light bar = median steps to first green test</text>
+</svg>

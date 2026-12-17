@@ -1,0 +1,30 @@
+{
+  "config": {
+    "protocol_version": "v2.0",
+    "data_version": "v2.0",
+    "pip_index_url": "https://pypi.tuna.tsinghua.edu.cn/simple",
+    "model_calls": 0
+  },
+  "code": "a47fde02714704b60bc9641360e6b3db9e742ed6",
+  "manifest": "d76c07330e192cd865a0406b197aa1f94fe75afafb8b6c15be446b700e159d07",
+  "groups": {
+    "baseline": {
+      "tp": 5,
+      "fp": 4,
+      "tn": 3,
+      "fn": 0
+    },
+    "observed": {
+      "tp": 5,
+      "fp": 0,
+      "tn": 7,
+      "fn": 0
+    }
+  },
+  "paired_timing": {
+    "n": 10,
+    "baseline": 0.5665,
+    "verifier": 3.333030796499984
+  },
+  "mismatches": []
+}

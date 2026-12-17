@@ -1,0 +1,10 @@
+experiment,group,n,infra_failed,initial_build_ok,ready,partial,runnable,recovery_ok,failed_init_recoverable,false_recovery,correct_stop,stop_total,median_recovery_s,total_tokens
+exp1_control,agent,3,0,0,0,0,0,0,3,0,0,0,21.78,211807
+exp1_control,agent_rag,3,0,0,0,0,0,0,3,0,0,0,24.49,197803
+exp1_control,rule_based,3,0,0,0,0,0,0,3,0,0,0,0.02,0
+exp1_envbench,agent,10,2,2,0,1,1,0,6,0,0,0,14.95,252734
+exp1_envbench,agent_rag,10,2,2,0,1,1,0,6,0,0,0,10.7,218096
+exp1_envbench,rule_based,10,1,2,0,1,1,0,7,0,0,0,0.03,0
+exp1_fixtures,agent,10,0,0,4,0,4,4,8,0,1,2,26.73,230605
+exp1_fixtures,agent_rag,10,0,0,4,0,4,4,8,0,0,2,28.6,261425
+exp1_fixtures,rule_based,10,0,0,4,0,4,4,8,0,2,2,4.15,0

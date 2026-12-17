@@ -1,0 +1,3 @@
+[submodule "CoreCoder"]
+	path = CoreCoder
+	url = https://github.com/he-yufeng/CoreCoder.git

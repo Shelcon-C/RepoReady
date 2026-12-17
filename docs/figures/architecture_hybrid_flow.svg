@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 440" width="980" height="440" role="img" aria-label="RepoReady System Architecture and Hybrid Recovery Flow">
+  <defs>
+    <style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }</style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="980" height="440" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="28" y="34" font-size="18" font-weight="700" fill="#0F172A">RepoReady System Architecture &amp; Hybrid Recovery Flow</text>
+  <text x="28" y="54" font-size="12" fill="#64748B">Control-Plane / Verification-Plane Separation · CoreCoder Runtime Reused vs RepoReady Owned Modules</text>
+  <rect x="28" y="76" width="160" height="74" rx="8" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+  <text x="108" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">1. Snapshot &amp;amp; Static</text>
+  <text x="108" y="116" text-anchor="middle" font-size="11" fill="#334155">RepositoryLoader</text>
+  <text x="108" y="132" text-anchor="middle" font-size="11" fill="#334155">Static Analyzer + AST</text>
+  <text x="108" y="148" text-anchor="middle" font-size="11" fill="#334155">Plan (Read-Only)</text>
+  <rect x="218" y="76" width="170" height="74" rx="8" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="303" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">2. Docker Builder</text>
+  <text x="303" y="116" text-anchor="middle" font-size="11" fill="#334155">Isolated Container</text>
+  <text x="303" y="132" text-anchor="middle" font-size="11" fill="#334155">Read-Only Repo Mount</text>
+  <text x="303" y="148" text-anchor="middle" font-size="11" fill="#334155">BuildResult Artifact</text>
+  <rect x="418" y="76" width="195" height="74" rx="8" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+  <text x="515" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">3. Hybrid Recovery</text>
+  <text x="515" y="116" text-anchor="middle" font-size="11" fill="#334155">Rule-First (0 Token)</text>
+  <text x="515" y="132" text-anchor="middle" font-size="11" fill="#334155">Agent Fallback (v3)</text>
+  <text x="515" y="148" text-anchor="middle" font-size="11" fill="#334155">Plan D Tokenizer Reserve</text>
+  <rect x="643" y="76" width="155" height="74" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="720" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">4. Independent Verifier</text>
+  <text x="720" y="116" text-anchor="middle" font-size="11" fill="#334155">Fresh Offline Container</text>
+  <text x="720" y="132" text-anchor="middle" font-size="11" fill="#334155">Pytest + Integrity Hash</text>
+  <text x="720" y="148" text-anchor="middle" font-size="11" fill="#334155">READY / PARTIAL / FAIL</text>
+  <rect x="828" y="76" width="124" height="74" rx="8" fill="#F5F3FF" stroke="#7C3AED" stroke-width="1.5"/>
+  <text x="890" y="98" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">5. Workspace</text>
+  <text x="890" y="116" text-anchor="middle" font-size="11" fill="#334155">export_workspace</text>
+  <text x="890" y="132" text-anchor="middle" font-size="11" fill="#334155">validate_workspace</text>
+  <text x="890" y="148" text-anchor="middle" font-size="11" fill="#334155">Strict Delivery</text>
+  <line x1="188" y1="113" x2="216" y2="113" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="388" y1="113" x2="416" y2="113" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="613" y1="113" x2="641" y2="113" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="798" y1="113" x2="826" y2="113" stroke="#475569" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <rect x="28" y="176" width="600" height="236" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="44" y="200" font-size="13" font-weight="700" fill="#0F172A">Hybrid Recovery &amp; Budget Control Loop (Owned by RepoReady)</text>
+  <rect x="46" y="214" width="164" height="76" rx="8" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <text x="128" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Stage A: Rule-First</text>
+  <text x="128" y="254" text-anchor="middle" font-size="11" fill="#334155">Deterministic rule_diagnosis</text>
+  <text x="128" y="270" text-anchor="middle" font-size="11" fill="#334155">Cython/Isolation/Declared</text>
+  <text x="128" y="286" text-anchor="middle" font-size="11" fill="#334155">0 Token · Instant Patch</text>
+  <rect x="238" y="214" width="178" height="76" rx="8" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/>
+  <text x="327" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Stage B: Agent Fallback</text>
+  <text x="327" y="254" text-anchor="middle" font-size="11" fill="#334155">CoreCoder Agent Loop</text>
+  <text x="327" y="270" text-anchor="middle" font-size="11" fill="#334155">5 Read-Only Tools (No Shell)</text>
+  <text x="327" y="286" text-anchor="middle" font-size="11" fill="#334155">Optional BM25 Knowledge</text>
+  <rect x="444" y="214" width="166" height="76" rx="8" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.5"/>
+  <text x="527" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Stage C: Policy Gate</text>
+  <text x="527" y="254" text-anchor="middle" font-size="11" fill="#334155">Allowed Actions Allowlist</text>
+  <text x="527" y="270" text-anchor="middle" font-size="11" fill="#334155">Declared-Only Deps Check</text>
+  <text x="527" y="286" text-anchor="middle" font-size="11" fill="#334155">POLICY_DENIED / STOP</text>
+  <line x1="210" y1="252" x2="236" y2="252" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <text x="223" y="244" text-anchor="middle" font-size="9" fill="#64748B">miss</text>
+  <line x1="416" y1="252" x2="442" y2="252" stroke="#475569" stroke-width="1.6" marker-end="url(#arrow)"/>
+  <rect x="46" y="314" width="564" height="80" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="328" y="336" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Plan D Official Tokenizer Dynamic Reservation &amp;amp; PooledTokenLedger</text>
+  <text x="328" y="354" text-anchor="middle" font-size="11" fill="#334155">Before chat/completions: POST /api/paas/v4/tokenizer -&gt; reserve = prompt + max(512, ceil(0.10*prompt)) + 2048</text>
+  <text x="328" y="370" text-anchor="middle" font-size="11" fill="#334155">Fail-closed on error/timeout · Actual overrun persisted + halts ledger across restarts · Cross-batch grant cap</text>
+  <text x="328" y="386" text-anchor="middle" font-size="11" fill="#334155">Empirically verified across 234 live glm-4.5-air requests: delta -2..+67 tokens, 0 overruns, 0 unsettled leases</text>
+  <rect x="648" y="176" width="304" height="236" rx="10" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="664" y="200" font-size="13" font-weight="700" fill="#0F172A">Module Ownership Boundary</text>
+  <rect x="664" y="214" width="272" height="74" rx="8" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5"/>
+  <text x="800" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Reused from CoreCoder (Unmodified)</text>
+  <text x="800" y="254" text-anchor="middle" font-size="11" fill="#334155">LLM OpenAI-Compatible Adapter</text>
+  <text x="800" y="270" text-anchor="middle" font-size="11" fill="#334155">Tool-Calling Agent Loop &amp;amp; Schema</text>
+  <text x="800" y="286" text-anchor="middle" font-size="11" fill="#334155">Token Estimator Helper</text>
+  <rect x="664" y="304" width="272" height="92" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+  <text x="800" y="326" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Independently Built in RepoReady</text>
+  <text x="800" y="344" text-anchor="middle" font-size="11" fill="#334155">Static Analyzer, Planner &amp;amp; Docker Sandbox</text>
+  <text x="800" y="360" text-anchor="middle" font-size="11" fill="#334155">Rule + Hybrid Recovery &amp;amp; Policy Engine</text>
+  <text x="800" y="376" text-anchor="middle" font-size="11" fill="#334155">Independent Verifier, Handoff &amp;amp; v2 Ledger</text>
+  <text x="800" y="392" text-anchor="middle" font-size="11" fill="#334155">BM25 Retrieval &amp;amp; Plan D Dynamic Reserve</text>
+</svg>

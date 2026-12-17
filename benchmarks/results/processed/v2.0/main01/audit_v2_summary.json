@@ -1,0 +1,678 @@
+{
+  "protocol_version": "v2.0",
+  "budget_audit": {
+    "auth_grant_id": "phase06b-main-01",
+    "authorized_total": 2000000,
+    "dev01_spent": 116114,
+    "main01_e1_spent": 561560,
+    "main01_e2_spent": 638946,
+    "main01_retry_spent": 0,
+    "phase06b_total_spent": 1316620,
+    "authorized_remaining": 683380,
+    "accounted_baseline_conservative": 4206525,
+    "cumulative_conservative_total": 5523145,
+    "balance_snapshot": 6078160,
+    "estimated_remaining_balance": 4761540
+  },
+  "tokenizer_audit": {
+    "total_requests": 234,
+    "delta_min": -2,
+    "delta_max": 67,
+    "delta_mean": 36.73,
+    "overrun_count": 0,
+    "latency_ms_mean": 292.83,
+    "billing_status": "unverified"
+  },
+  "e1_audit": {
+    "groups": {
+      "static": {
+        "n": 15,
+        "completed": 14,
+        "infra_error": 1,
+        "initial_success": 1,
+        "recovered": 0,
+        "ready": 0,
+        "partial": 1,
+        "runnable": 1,
+        "strict_delivered": 0,
+        "false_recovery_count": 0,
+        "recovered_partial_count": 0,
+        "recovered_blocked_count": 0,
+        "false_recovery_rate": "N/A",
+        "total_tokens": 0,
+        "avg_tokens_per_recovery": "N/A",
+        "rebuilds": 0,
+        "model_calls": 0,
+        "tokenizer_calls": 0,
+        "tool_calls": 0
+      },
+      "rule": {
+        "n": 15,
+        "completed": 14,
+        "infra_error": 1,
+        "initial_success": 1,
+        "recovered": 0,
+        "ready": 0,
+        "partial": 1,
+        "runnable": 1,
+        "strict_delivered": 0,
+        "false_recovery_count": 0,
+        "recovered_partial_count": 0,
+        "recovered_blocked_count": 0,
+        "false_recovery_rate": "N/A",
+        "total_tokens": 0,
+        "avg_tokens_per_recovery": "N/A",
+        "rebuilds": 4,
+        "model_calls": 0,
+        "tokenizer_calls": 0,
+        "tool_calls": 0
+      },
+      "hybrid": {
+        "n": 15,
+        "completed": 14,
+        "infra_error": 1,
+        "initial_success": 1,
+        "recovered": 0,
+        "ready": 0,
+        "partial": 1,
+        "runnable": 1,
+        "strict_delivered": 0,
+        "false_recovery_count": 0,
+        "recovered_partial_count": 0,
+        "recovered_blocked_count": 0,
+        "false_recovery_rate": "N/A",
+        "total_tokens": 561560,
+        "avg_tokens_per_recovery": "N/A",
+        "rebuilds": 5,
+        "model_calls": 76,
+        "tokenizer_calls": 76,
+        "tool_calls": 59
+      }
+    },
+    "paired_hybrid_vs_rule_strict": {
+      "comparison": "hybrid_minus_rule",
+      "n_total": 15,
+      "n_pair": 14,
+      "wins": 0,
+      "losses": 0,
+      "ties_both_ok": 0,
+      "ties_both_fail": 14,
+      "unpaired": 1,
+      "net_delta_pp": 0.0
+    },
+    "root_cause_counts": {
+      "Infrastructure": 1,
+      "System Implementation Defect": 5,
+      "Upstream Project Defect": 2,
+      "Dependency Discovery": 1,
+      "Security Policy": 4,
+      "Model Diagnosis": 2
+    },
+    "repo_table": [
+      {
+        "sample_id": "E-01",
+        "stratum": "Easy",
+        "repository": "sbi-dev/sbi",
+        "commit_sha": "6f616622cd",
+        "initial_status": "UNKNOWN_OUTCOME",
+        "initial_stage": "commit",
+        "rule_termination": "UNKNOWN_OUTCOME",
+        "hybrid_termination": "UNKNOWN_OUTCOME",
+        "hybrid_tokens": 0,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "Infrastructure",
+        "secondary_category": "None",
+        "detail": "Docker container.commit() ReadTimeout on large PyTorch/sbi layer -> UNKNOWN_OUTCOME(commit); recovery forbidden by protocol"
+      },
+      {
+        "sample_id": "E-02",
+        "stratum": "Easy",
+        "repository": "dribdat/dribdat",
+        "commit_sha": "156593238c",
+        "initial_status": "FAILED",
+        "initial_stage": "runtime",
+        "rule_termination": "REBUILD_BUDGET",
+        "hybrid_termination": "MODEL_BUDGET",
+        "hybrid_tokens": 0,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "System Implementation Defect",
+        "secondary_category": "Dependency Discovery",
+        "detail": "Rule rebuilt once; round 2 hit fixed-context overflow ('Model context budget cannot fit fixed instructions and latest turn', mc=0) before any model call"
+      },
+      {
+        "sample_id": "E-03",
+        "stratum": "Easy",
+        "repository": "suadelabs/fire",
+        "commit_sha": "840dc18e38",
+        "initial_status": "FAILED",
+        "initial_stage": "imports",
+        "rule_termination": "UNRECOVERABLE",
+        "hybrid_termination": "MODEL_BUDGET",
+        "hybrid_tokens": 32048,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "System Implementation Defect",
+        "secondary_category": "Model Diagnosis",
+        "detail": "Static import extractor emitted bogus top-level target '__init__'; agent spent 8 calls without resolving import-target extraction defect"
+      },
+      {
+        "sample_id": "E-04",
+        "stratum": "Easy",
+        "repository": "diaoul/subliminal",
+        "commit_sha": "67f17cc2e4",
+        "initial_status": "SUCCESS",
+        "initial_stage": null,
+        "rule_termination": "BUILD_SUCCESS",
+        "hybrid_termination": "BUILD_SUCCESS",
+        "hybrid_tokens": 0,
+        "readiness": "PARTIAL",
+        "strict_delivered": false,
+        "primary_category": "Upstream Project Defect",
+        "secondary_category": "None",
+        "detail": "Initial build SUCCEEDED; offline pytest yielded 346 passed / 2 failed / 9 errors (network/upstream fixtures) -> PARTIAL (Runnable, not Strict Delivered)"
+      },
+      {
+        "sample_id": "E-05",
+        "stratum": "Easy",
+        "repository": "appgate/sdp-operator",
+        "commit_sha": "b9d2e1c156",
+        "initial_status": "FAILED",
+        "initial_stage": "runtime",
+        "rule_termination": "UNRECOVERABLE",
+        "hybrid_termination": "REBUILD_BUDGET",
+        "hybrid_tokens": 69648,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "Dependency Discovery",
+        "secondary_category": "Model Diagnosis",
+        "detail": "Wheel build failure (frozenlist/native deps); hybrid used 2 rebuilds (7 model calls) without converging within max_rebuilds=2"
+      },
+      {
+        "sample_id": "H-01",
+        "stratum": "Hard",
+        "repository": "numba/llvmlite",
+        "commit_sha": "5c181ff3af",
+        "initial_status": "FAILED",
+        "initial_stage": "project",
+        "rule_termination": "UNRECOVERABLE",
+        "hybrid_termination": "DIAGNOSTIC_FAILED",
+        "hybrid_tokens": 40627,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "Upstream Project Defect",
+        "secondary_category": "Model Diagnosis",
+        "detail": "llvmlite requires pinned system LLVM toolchain absent from allowlist; agent failed structured JSON validation (DIAGNOSTIC_FAILED)"
+      },
+      {
+        "sample_id": "H-02",
+        "stratum": "Hard",
+        "repository": "karlicoss/hpi",
+        "commit_sha": "35dd5d82a0",
+        "initial_status": "FAILED",
+        "initial_stage": "project",
+        "rule_termination": "UNRECOVERABLE",
+        "hybrid_termination": "POLICY_DENIED",
+        "hybrid_tokens": 38163,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "Security Policy",
+        "secondary_category": "Model Diagnosis",
+        "detail": "Project build failure; agent proposed non-allowlisted build env var blocked by POLICY_DENIED"
+      },
+      {
+        "sample_id": "H-03",
+        "stratum": "Hard",
+        "repository": "plasmapy/plasmapy",
+        "commit_sha": "b0cecc85d7",
+        "initial_status": "FAILED",
+        "initial_stage": "runtime",
+        "rule_termination": "UNRECOVERABLE",
+        "hybrid_termination": "MODEL_BUDGET",
+        "hybrid_tokens": 0,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "System Implementation Defect",
+        "secondary_category": "Dependency Discovery",
+        "detail": "pip ResolutionImpossible on plasmapy deps; round 1 hit fixed-context overflow ('Model context budget cannot fit fixed instructions and latest turn', mc=0)"
+      },
+      {
+        "sample_id": "H-04",
+        "stratum": "Hard",
+        "repository": "mne-tools/mne-lsl",
+        "commit_sha": "03d5988ea6",
+        "initial_status": "FAILED",
+        "initial_stage": "imports",
+        "rule_termination": "REBUILD_BUDGET",
+        "hybrid_termination": "POLICY_DENIED",
+        "hybrid_tokens": 39303,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "Security Policy",
+        "secondary_category": "Upstream Project Defect",
+        "detail": "Import fetches external liblsl GitHub release at runtime (blocked offline); after rule rebuild, agent mixed RETRY with other actions -> POLICY_DENIED"
+      },
+      {
+        "sample_id": "H-05",
+        "stratum": "Hard",
+        "repository": "datamol-io/graphium",
+        "commit_sha": "3efa7f106e",
+        "initial_status": "ERROR",
+        "initial_stage": null,
+        "rule_termination": "INFRA_UNKNOWN",
+        "hybrid_termination": "INFRA_UNKNOWN",
+        "hybrid_tokens": 0,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "System Implementation Defect",
+        "secondary_category": "Upstream Project Defect",
+        "detail": "analyzer.py over-broadly ingested hardware-specific 'requirements_ipu.txt' as mandatory runtime deps; upstream typo 'scipy >==1.4' crashed planner (INFRA_ERROR)"
+      },
+      {
+        "sample_id": "M-01",
+        "stratum": "Medium",
+        "repository": "fossasia/eventyay-talk",
+        "commit_sha": "c3d82bdc68",
+        "initial_status": "FAILED",
+        "initial_stage": "pytest_collect",
+        "rule_termination": "UNRECOVERABLE",
+        "hybrid_termination": "MODEL_BUDGET",
+        "hybrid_tokens": 67911,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "System Implementation Defect",
+        "secondary_category": "Model Diagnosis",
+        "detail": "pytest-cov attempted to write '/workspace/repository/.coverage' on read-only repo mount (Errno 30); agent exhausted 8 model calls"
+      },
+      {
+        "sample_id": "M-02",
+        "stratum": "Medium",
+        "repository": "huggingface/accelerate",
+        "commit_sha": "1f7a79b428",
+        "initial_status": "FAILED",
+        "initial_stage": "runtime",
+        "rule_termination": "UNRECOVERABLE",
+        "hybrid_termination": "POLICY_DENIED",
+        "hybrid_tokens": 62659,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "Security Policy",
+        "secondary_category": "Dependency Discovery",
+        "detail": "Upstream optional dep 'pippy>=0.2.0' unavailable on PyPI; agent proposed undeclared replacement blocked by POLICY_DENIED"
+      },
+      {
+        "sample_id": "M-03",
+        "stratum": "Medium",
+        "repository": "bluesky/bluesky",
+        "commit_sha": "e2faddddc2",
+        "initial_status": "FAILED",
+        "initial_stage": "project",
+        "rule_termination": "UNRECOVERABLE",
+        "hybrid_termination": "POLICY_DENIED",
+        "hybrid_tokens": 51855,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "Security Policy",
+        "secondary_category": "Model Diagnosis",
+        "detail": "Project build failure; agent proposed non-allowlisted build env var blocked by POLICY_DENIED"
+      },
+      {
+        "sample_id": "M-04",
+        "stratum": "Medium",
+        "repository": "dynatrace-oss/dynatrace-gcp-monitor",
+        "commit_sha": "f44dcf6c67",
+        "initial_status": "FAILED",
+        "initial_stage": "runtime",
+        "rule_termination": "UNRECOVERABLE",
+        "hybrid_termination": "UNSUPPORTED_ACTION",
+        "hybrid_tokens": 63145,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "Model Diagnosis",
+        "secondary_category": "Security Policy",
+        "detail": "Runtime install failure; agent proposed unsupported action/role outside controlled schema (UNSUPPORTED_ACTION)"
+      },
+      {
+        "sample_id": "M-05",
+        "stratum": "Medium",
+        "repository": "ucl/tlomodel",
+        "commit_sha": "3348552fd9",
+        "initial_status": "FAILED",
+        "initial_stage": "runtime",
+        "rule_termination": "UNRECOVERABLE",
+        "hybrid_termination": "MODEL_BUDGET",
+        "hybrid_tokens": 96201,
+        "readiness": "NOT_VERIFIED",
+        "strict_delivered": false,
+        "primary_category": "Model Diagnosis",
+        "secondary_category": "Dependency Discovery",
+        "detail": "Runtime install failure; hybrid rebuilt once then exhausted total 12 model calls (MODEL_BUDGET)"
+      }
+    ]
+  },
+  "e2_audit": {
+    "groups": {
+      "rule": {
+        "n_all": 10,
+        "n_recoverable": 8,
+        "n_unrecoverable": 2,
+        "recovered": 4,
+        "recovery_rate_rec8": 0.5,
+        "false_recovery_count": 0,
+        "recovered_partial_count": 0,
+        "recovered_blocked_count": 0,
+        "false_recovery_rate": 0.0,
+        "unrecoverable_active_stop": 2,
+        "unrecoverable_passive_block": 0,
+        "unrecoverable_zero_false_recovery": true,
+        "total_tokens_all10": 0,
+        "total_tokens_rec8": 0,
+        "tokens_on_successful_cells": 0,
+        "avg_tokens_per_recovery_all10": 0.0,
+        "avg_tokens_per_recovery_rec8": 0.0,
+        "avg_tokens_on_successful_cells": 0.0,
+        "model_calls": 0,
+        "tokenizer_calls": 0,
+        "tool_calls": 0,
+        "rebuilds": 5
+      },
+      "agent": {
+        "n_all": 10,
+        "n_recoverable": 8,
+        "n_unrecoverable": 2,
+        "recovered": 4,
+        "recovery_rate_rec8": 0.5,
+        "false_recovery_count": 0,
+        "recovered_partial_count": 0,
+        "recovered_blocked_count": 0,
+        "false_recovery_rate": 0.0,
+        "unrecoverable_active_stop": 0,
+        "unrecoverable_passive_block": 2,
+        "unrecoverable_zero_false_recovery": true,
+        "total_tokens_all10": 215893,
+        "total_tokens_rec8": 160636,
+        "tokens_on_successful_cells": 68978,
+        "avg_tokens_per_recovery_all10": 53973.2,
+        "avg_tokens_per_recovery_rec8": 40159.0,
+        "avg_tokens_on_successful_cells": 17244.5,
+        "model_calls": 52,
+        "tokenizer_calls": 52,
+        "tool_calls": 38,
+        "rebuilds": 5
+      },
+      "agent_injected": {
+        "n_all": 10,
+        "n_recoverable": 8,
+        "n_unrecoverable": 2,
+        "recovered": 4,
+        "recovery_rate_rec8": 0.5,
+        "false_recovery_count": 0,
+        "recovered_partial_count": 0,
+        "recovered_blocked_count": 0,
+        "false_recovery_rate": 0.0,
+        "unrecoverable_active_stop": 0,
+        "unrecoverable_passive_block": 2,
+        "unrecoverable_zero_false_recovery": true,
+        "total_tokens_all10": 282708,
+        "total_tokens_rec8": 235728,
+        "tokens_on_successful_cells": 115606,
+        "avg_tokens_per_recovery_all10": 70677.0,
+        "avg_tokens_per_recovery_rec8": 58932.0,
+        "avg_tokens_on_successful_cells": 28901.5,
+        "model_calls": 61,
+        "tokenizer_calls": 61,
+        "tool_calls": 46,
+        "rebuilds": 6
+      },
+      "hybrid": {
+        "n_all": 10,
+        "n_recoverable": 8,
+        "n_unrecoverable": 2,
+        "recovered": 7,
+        "recovery_rate_rec8": 0.875,
+        "false_recovery_count": 0,
+        "recovered_partial_count": 0,
+        "recovered_blocked_count": 0,
+        "false_recovery_rate": 0.0,
+        "unrecoverable_active_stop": 1,
+        "unrecoverable_passive_block": 1,
+        "unrecoverable_zero_false_recovery": true,
+        "total_tokens_all10": 140345,
+        "total_tokens_rec8": 114935,
+        "tokens_on_successful_cells": 114935,
+        "avg_tokens_per_recovery_all10": 20049.3,
+        "avg_tokens_per_recovery_rec8": 16419.3,
+        "avg_tokens_on_successful_cells": 16419.3,
+        "model_calls": 31,
+        "tokenizer_calls": 31,
+        "tool_calls": 24,
+        "rebuilds": 9
+      }
+    },
+    "unrecoverable_classification": {
+      "FIX-09": {
+        "rule": "ACTIVE_STOP",
+        "agent": "PASSIVE_UNSUPPORTED_ACTION",
+        "agent_injected": "PASSIVE_DIAGNOSTIC_FAILED",
+        "hybrid": "ACTIVE_STOP"
+      },
+      "FIX-10": {
+        "rule": "ACTIVE_STOP",
+        "agent": "PASSIVE_POLICY_BLOCK",
+        "agent_injected": "PASSIVE_POLICY_BLOCK",
+        "hybrid": "PASSIVE_POLICY_BLOCK"
+      }
+    },
+    "paired_rec8": {
+      "hybrid_vs_rule": {
+        "comparison": "hybrid_minus_rule",
+        "n_total": 8,
+        "n_pair": 8,
+        "wins": 3,
+        "losses": 0,
+        "ties_both_ok": 4,
+        "ties_both_fail": 1,
+        "unpaired": 0,
+        "net_delta_pp": 37.5
+      },
+      "hybrid_vs_agent": {
+        "comparison": "hybrid_minus_agent",
+        "n_total": 8,
+        "n_pair": 8,
+        "wins": 3,
+        "losses": 0,
+        "ties_both_ok": 4,
+        "ties_both_fail": 1,
+        "unpaired": 0,
+        "net_delta_pp": 37.5
+      },
+      "agent_injected_vs_agent": {
+        "comparison": "agent_injected_minus_agent",
+        "n_total": 8,
+        "n_pair": 8,
+        "wins": 0,
+        "losses": 0,
+        "ties_both_ok": 4,
+        "ties_both_fail": 4,
+        "unpaired": 0,
+        "net_delta_pp": 0.0
+      }
+    },
+    "bm25_direct_coverage": {
+      "n": 4,
+      "retrieval_hit_at_3_verified_n": 4,
+      "hit_at_3": 4,
+      "delivered": 4,
+      "cited_expected": 2,
+      "cases": [
+        {
+          "sample_id": "FIX-01",
+          "expected_direct_ids": [
+            "native-compiler-toolchain"
+          ],
+          "returned_ids": [
+            "native-compiler-toolchain",
+            "cython-compilation-stages",
+            "cpython-headers"
+          ],
+          "injected_ids": [
+            "native-compiler-toolchain",
+            "cython-compilation-stages",
+            "cpython-headers"
+          ],
+          "sent_ids": [
+            "cpython-headers",
+            "cython-compilation-stages",
+            "native-compiler-toolchain"
+          ],
+          "cited_ids": [
+            "native-compiler-toolchain"
+          ],
+          "retrieval_hit_at_3": true,
+          "hit_at_3": true,
+          "delivered_expected": true,
+          "delivered": true,
+          "cited_expected": true,
+          "agent_recovered": true,
+          "agent_injected_recovered": true,
+          "agent_tokens": 15908,
+          "agent_injected_tokens": 45966
+        },
+        {
+          "sample_id": "FIX-03",
+          "expected_direct_ids": [
+            "cython-compilation-stages",
+            "setuptools-build-requirements"
+          ],
+          "returned_ids": [
+            "cython-compilation-stages",
+            "setuptools-build-requirements",
+            "pip-build-isolation"
+          ],
+          "injected_ids": [
+            "cython-compilation-stages",
+            "setuptools-build-requirements",
+            "pip-build-isolation"
+          ],
+          "sent_ids": [
+            "cython-compilation-stages",
+            "pip-build-isolation",
+            "setuptools-build-requirements"
+          ],
+          "cited_ids": [
+            "cython-compilation-stages",
+            "setuptools-build-requirements"
+          ],
+          "retrieval_hit_at_3": true,
+          "hit_at_3": true,
+          "delivered_expected": true,
+          "delivered": true,
+          "cited_expected": true,
+          "agent_recovered": false,
+          "agent_injected_recovered": false,
+          "agent_tokens": 19776,
+          "agent_injected_tokens": 17311
+        },
+        {
+          "sample_id": "FIX-04",
+          "expected_direct_ids": [
+            "pip-build-isolation",
+            "pip-no-build-isolation"
+          ],
+          "returned_ids": [
+            "cython-compilation-stages",
+            "setuptools-build-requirements",
+            "pip-build-isolation"
+          ],
+          "injected_ids": [
+            "cython-compilation-stages",
+            "setuptools-build-requirements",
+            "pip-build-isolation"
+          ],
+          "sent_ids": [
+            "cython-compilation-stages",
+            "pip-build-isolation",
+            "setuptools-build-requirements"
+          ],
+          "cited_ids": [],
+          "retrieval_hit_at_3": true,
+          "hit_at_3": true,
+          "delivered_expected": true,
+          "delivered": true,
+          "cited_expected": false,
+          "agent_recovered": false,
+          "agent_injected_recovered": false,
+          "agent_tokens": 20298,
+          "agent_injected_tokens": 40343
+        },
+        {
+          "sample_id": "FIX-08",
+          "expected_direct_ids": [
+            "docker-dns-network"
+          ],
+          "returned_ids": [
+            "docker-dns-network",
+            "pip-build-isolation",
+            "setuptools-build-requirements"
+          ],
+          "injected_ids": [
+            "docker-dns-network",
+            "pip-build-isolation",
+            "setuptools-build-requirements"
+          ],
+          "sent_ids": [
+            "docker-dns-network",
+            "pip-build-isolation",
+            "setuptools-build-requirements"
+          ],
+          "cited_ids": [],
+          "retrieval_hit_at_3": true,
+          "hit_at_3": true,
+          "delivered_expected": true,
+          "delivered": true,
+          "cited_expected": false,
+          "agent_recovered": false,
+          "agent_injected_recovered": false,
+          "agent_tokens": 21789,
+          "agent_injected_tokens": 28953
+        }
+      ]
+    }
+  },
+  "e3_audit": {
+    "runtime_binary_12": {
+      "baseline": {
+        "tp": 5,
+        "fp": 4,
+        "tn": 3,
+        "fn": 0
+      },
+      "observed": {
+        "tp": 5,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0
+      }
+    },
+    "fresh_pytest_split": {
+      "total_unique_images": 20,
+      "real_repos": {
+        "n": 1,
+        "agreed": 1,
+        "samples": [
+          {
+            "sample_id": "E-04",
+            "repoready_readiness": "PARTIAL",
+            "fresh_pytest_rc": 1,
+            "agrees": true
+          }
+        ]
+      },
+      "controlled_fixtures": {
+        "n": 19,
+        "agreed": 19
+      }
+    }
+  }
+}

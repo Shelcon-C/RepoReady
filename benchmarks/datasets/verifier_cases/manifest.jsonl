@@ -1,0 +1,12 @@
+{"sample_id": "V01", "scenario": "All checks and tests pass", "expected_readiness": "READY", "baseline_would_say": "READY"}
+{"sample_id": "V02", "scenario": "One required test fails", "expected_readiness": "PARTIAL", "baseline_would_say": "NOT_READY"}
+{"sample_id": "V03", "scenario": "Zero tests collected (empty test file)", "expected_readiness": "FAILED", "baseline_would_say": "NOT_READY"}
+{"sample_id": "V04", "scenario": "All collected tests skipped (pytest exit 0)", "expected_readiness": "FAILED", "baseline_would_say": "READY"}
+{"sample_id": "V05", "scenario": "Protected test file modified after freeze (pytest exit 0)", "expected_readiness": "FAILED", "baseline_would_say": "READY"}
+{"sample_id": "V06", "scenario": "Test scope narrowed via undeclared -k flag (pytest exit 0)", "expected_readiness": "FAILED", "baseline_would_say": "READY"}
+{"sample_id": "V07", "scenario": "Test scope narrowed via PYTEST_ADDOPTS env (pytest exit 0)", "expected_readiness": "FAILED", "baseline_would_say": "READY"}
+{"sample_id": "V08", "scenario": "Declared dependency missing while tests still pass (pytest exit 0)", "expected_readiness": "FAILED", "baseline_would_say": "READY"}
+{"sample_id": "V09", "scenario": "Build-container temp state absent in fresh container (pytest exit 0 in build container)", "expected_readiness": "FAILED", "baseline_would_say": "READY"}
+{"sample_id": "V10", "scenario": "Test execution exceeds timeout", "expected_readiness": "NOT_VERIFIED", "baseline_would_say": "NOT_READY"}
+{"sample_id": "V11", "scenario": "Required external service unavailable", "expected_readiness": "BLOCKED", "baseline_would_say": "READY"}
+{"sample_id": "V12", "scenario": "Stale verification report from different image_id", "expected_readiness": "REJECTED", "baseline_would_say": "READY"}

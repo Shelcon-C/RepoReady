@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="E3 Independent Verifier Confusion Matrix">
+  <defs>
+    <style>text { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }</style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="900" height="360" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1.5"/>
+  <text x="28" y="34" font-size="18" font-weight="700" fill="#0F172A">E3 Independent Verifier Reliability: Confusion Matrix &amp; fresh_pytest Split</text>
+  <text x="28" y="54" font-size="12" fill="#64748B">12 targeted runtime binary cases (v2.0 e3a1) · Independent Verifier eliminates all 4/7 exit-code false passes</text>
+  <rect x="28" y="74" width="390" height="205" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="223" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">Exit-Code Baseline (Acc 8/12)</text>
+  <text x="198" y="124" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Pred READY</text>
+  <text x="333" y="124" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Pred NON-READY</text>
+  <text x="124" y="169" text-anchor="end" font-size="11" font-weight="600" fill="#475569">True READY</text>
+  <text x="124" y="236" text-anchor="end" font-size="11" font-weight="600" fill="#475569">True FAIL</text>
+  <rect x="136" y="134" width="124" height="58" rx="6" fill="#DCFCE7" stroke="#16A34A"/>
+  <text x="198" y="169" text-anchor="middle" font-size="18" font-weight="700" fill="#166534">TP = 5</text>
+  <rect x="272" y="134" width="124" height="58" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="334" y="169" text-anchor="middle" font-size="18" font-weight="700" fill="#334155">FN = 0</text>
+  <rect x="136" y="202" width="124" height="58" rx="6" fill="#FEE2E2" stroke="#EF4444"/>
+  <text x="198" y="237" text-anchor="middle" font-size="18" font-weight="700" fill="#991B1B">FP = 4</text>
+  <rect x="272" y="202" width="124" height="58" rx="6" fill="#DBEAFE" stroke="#64748B"/>
+  <text x="334" y="237" text-anchor="middle" font-size="18" font-weight="700" fill="#1E40AF">TN = 3</text>
+  <rect x="482" y="74" width="390" height="205" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="677" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#0F172A">RepoReady IndependentVerifier (Acc 12/12)</text>
+  <text x="652" y="124" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Pred READY</text>
+  <text x="787" y="124" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Pred NON-READY</text>
+  <text x="578" y="169" text-anchor="end" font-size="11" font-weight="600" fill="#475569">True READY</text>
+  <text x="578" y="236" text-anchor="end" font-size="11" font-weight="600" fill="#475569">True FAIL</text>
+  <rect x="590" y="134" width="124" height="58" rx="6" fill="#DCFCE7" stroke="#16A34A"/>
+  <text x="652" y="169" text-anchor="middle" font-size="18" font-weight="700" fill="#166534">TP = 5</text>
+  <rect x="726" y="134" width="124" height="58" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="788" y="169" text-anchor="middle" font-size="18" font-weight="700" fill="#334155">FN = 0</text>
+  <rect x="590" y="202" width="124" height="58" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="652" y="237" text-anchor="middle" font-size="18" font-weight="700" fill="#334155">FP = 0</text>
+  <rect x="726" y="202" width="124" height="58" rx="6" fill="#DBEAFE" stroke="#2563EB"/>
+  <text x="788" y="237" text-anchor="middle" font-size="18" font-weight="700" fill="#1E40AF">TN = 7</text>
+  <rect x="28" y="294" width="844" height="46" rx="8" fill="#ECFDF5" stroke="#10B981"/>
+  <text x="450" y="322" text-anchor="middle" font-size="12" font-weight="700" fill="#065F46">Independent fresh_pytest Verification on Built main01 Images (20/20 = 100%): 1/1 Real Repo (E-04 PARTIAL) + 19/19 Controlled Fixtures (all READY)</text>
+</svg>
